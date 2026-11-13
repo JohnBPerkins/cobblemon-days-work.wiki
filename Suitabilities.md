@@ -1,71 +1,103 @@
 # Suitabilities
 
-A **suitability** is a kind of work a Pokémon can do. A Pokémon gets suitabilities from its
-**types**, and some species get extra ones. A Pokémon can only take a [job](Jobs) if it has that
-job's suitability.
+A **suitability** (or work skill) is a kind of work a Pokémon can do, at a **level** from 1 to 5. A
+Pokémon gets suitabilities from its **types**, and some species get extra ones. A Pokémon can only
+take a [job](Jobs) if it has that job's suitability.
+
+To look up a particular Pokémon, see [Work skills by Pokémon](Work-Skills-by-Pokemon), or its PC
+and summary screens in game.
 
 ## From types
 
-| Type | Suitabilities |
+| Type | Work skills |
 |---|---|
-| Fire | Kindling |
-| Water | Watering |
-| Grass | Planting, Gathering |
-| Electric | Generating Electricity |
-| Rock | Mining |
-| Ground | Mining |
-| Psychic | Medicine Production, Transporting |
-| Ice | Cooling |
-| Fighting | Lumbering |
-| Steel | Lumbering |
-| Flying | Transporting |
-| Ghost | Nether |
-| Normal | Farming |
+| Normal | [Farming](Farming-Workers) |
+| Fire | [Kindling](Kindling-Workers) |
+| Water | [Watering](Watering-Workers) |
+| Grass | [Planting](Planting-Workers), [Gathering](Gathering-Workers) |
+| Electric | [Generating Electricity](Generating-Electricity-Workers) |
+| Ice | [Cooling](Cooling-Workers) |
+| Fighting | [Lumbering](Lumbering-Workers) |
+| Poison | none |
+| Ground | [Mining](Mining-Workers) |
+| Flying | [Transporting](Transporting-Workers) |
+| Psychic | [Medicine Production](Medicine-Production-Workers) |
+| Bug | none |
+| Rock | [Mining](Mining-Workers) |
+| Ghost | [Nether Work](Nether-Workers) |
+| Dragon | none |
+| Dark | none |
+| Steel | none |
+| Fairy | none |
 
-Dual-type Pokémon get the suitabilities of both types. For example, Pidgey (Normal/Flying) gets
-Farming and Transporting.
+Dual-type Pokémon get the suitabilities of both types: Gyarados (Water/Flying) waters crops and
+transports.
 
-Bug, Poison, Dragon, Dark and Fairy types don't give a suitability on their own yet.
+## Every work skill
 
-## From species
+Each skill's page lists every Pokémon that can do it, at its level, and why: its type, or an entry
+for its species.
 
-These species get an extra suitability on top of their types.
+| Work skill | From types | Species entries | Who |
+|---|---|---|---|
+| Kindling | Fire | 0 | [Every Pokémon](Kindling-Workers) |
+| Watering | Water | 0 | [Every Pokémon](Watering-Workers) |
+| Planting | Grass | 0 | [Every Pokémon](Planting-Workers) |
+| Generating Electricity | Electric | 0 | [Every Pokémon](Generating-Electricity-Workers) |
+| Handiwork | none | 29 | [Every Pokémon](Handiwork-Workers) |
+| Gathering | Grass | 8 | [Every Pokémon](Gathering-Workers) |
+| Lumbering | Fighting | 32 | [Every Pokémon](Lumbering-Workers) |
+| Mining | Ground, Rock | 0 | [Every Pokémon](Mining-Workers) |
+| Medicine Production | Psychic | 0 | [Every Pokémon](Medicine-Production-Workers) |
+| Cooling | Ice | 0 | [Every Pokémon](Cooling-Workers) |
+| Transporting | Flying | 0 | [Every Pokémon](Transporting-Workers) |
+| Nether Work | Ghost | 0 | [Every Pokémon](Nether-Workers) |
+| Farming | Normal | 12 | [Every Pokémon](Farming-Workers) |
 
-**Handiwork:** Machop, Machoke, Machamp, Timburr, Gurdurr, Conkeldurr, Meowth, Persian, Aipom,
-Ambipom, Mankey, Primeape, Annihilape, Pancham, Pangoro, Monferno, Infernape, Riolu, Lucario, Sawk,
-Throh, Makuhita, Hariyama, Hitmonlee, Hitmonchan, Hitmontop, Slakoth, Vigoroth, Slaking
+## What each work skill does today
 
-**Lumbering:** Treecko, Grovyle, Sceptile, Pinsir, Heracross, Scyther, Scizor, Durant, Escavalier,
-Kartana, Phantump, Trevenant
-
-**Gathering:** Tropius, Exeggutor, Shiftry, Cherubi, Cherrim, Bounsweet, Steenee, Tsareena
-
-**Farming:** Miltank, Wooloo, Dubwool, Mareep, Flaaffy, Ampharos, Combee, Vespiquen, Tropius,
-Shuckle, Chansey, Blissey
-
-## What each suitability does today
-
-| Suitability | Jobs | Status |
+| Work skill | Jobs | Status |
 |---|---|---|
 | Kindling | Light furnaces, blast furnaces and smokers | Working |
+| Watering | Water growing crops, sometimes fertilizing them | Working |
 | Planting | Take seeds from chests and plant farmland | Working |
 | Gathering | Harvest ripe crops and berries | Working |
 | Lumbering | Chop trees and replant saplings | Working |
-| Transporting | Pick up dropped items | Working |
-| Nether | Plant nether wart on soul sand | Working |
-| Mining | Mine ores | In progress |
-| Handiwork | Crafting tables | Planned |
-| Medicine Production | Brewing stands | Planned |
-| Watering | Watering crops | Planned |
-| Generating Electricity | Powering devices | Planned |
-| Cooling | Cooling containers | Planned |
-| Farming | Producing ranch items | Planned |
+| Transporting | Pick up drops, deliver them to chests and troughs, restock troughs | Working |
+| Nether Work | Plant and harvest nether wart; chop crimson and warped trees (with Lumbering) | Working |
+| Mining | Mine ores | Not yet |
+| Handiwork | Crafting | Not yet |
+| Medicine Production | Brewing | Not yet |
+| Generating Electricity | Powering devices | Not yet |
+| Cooling | Cooling containers | Not yet |
+| Farming | Producing ranch items | Not yet |
 
-Any worker can deliver items it's holding to a chest, whatever its suitabilities. See
-[Workers](Workers#inventory).
+The PC and summary only show the skills that have work so far.
 
-## Suitability levels
+## Work levels
 
-The code tracks a level for each suitability. For example, a Pokémon whose two types both give
-the same suitability scores higher, and Machamp outranks Machop at Handiwork. Levels don't
-affect how fast or well a Pokémon works yet.
+A Pokémon's level for a job (1 to 5) comes from how strong it is: its **base stat total**.
+
+| Base stat total | Level | For example |
+|---|---|---|
+| under 350 | 1 | Squirtle (314), Magikarp (200) |
+| 350 to 449 | 2 | Wartortle (405) |
+| 450 to 549 | 3 | Blastoise (530), Vaporeon (525), Lapras (535) |
+| 550 to 649 | 4 | Dragonite (600), most legendaries |
+| 650 or more | 5 | Kyogre (670), Mewtwo (680) |
+
+- **From a type:** one level less for each earlier form in the Pokémon's evolution line that
+  didn't have that type. Hisuian Typhlosion does Kindling at 3, but Nether work at only 1, as
+  Cyndaquil and Quilava were Fire but not Ghost. Vaporeon waters at 2, as Eevee was Normal. With two
+  types that give the job, the better level counts.
+- **From a species entry:** the level its stats give, whatever its earlier forms were. Kingambit
+  chops at 4. A datapack can give a species a level or more above that (see
+  [Datapacks and Tags](Datapacks-and-Tags#work-skills)).
+- An admin can set a species' level outright in game with `/palworks suitability set` (see
+  [Commands](Commands)).
+
+A Pokémon's level only changes as it evolves or changes form, not as it levels up.
+
+Levels so far change how often a Watering worker fertilizes crops: 10% a level by default (the
+`fertilize_chance_per_level` [setting](Configuration)), so a level 1 Squirtle fertilizes 10% of
+the crops it waters and a level 3 Blastoise 30%.
