@@ -69,21 +69,21 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 53 | Persian (Alola) | Dark | 440 | [Handiwork](Handiwork-Workers) 2 |
 | 54 | Psyduck | Water | 320 | [Watering](Watering-Workers) 1 |
 | 55 | Golduck | Water | 500 | [Watering](Watering-Workers) 3 |
-| 56 | Mankey | Fighting | 305 | [Handiwork](Handiwork-Workers) 1, [Lumbering](Lumbering-Workers) 1 |
-| 57 | Primeape | Fighting | 455 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3 |
+| 56 | Mankey | Fighting | 305 | [Handiwork](Handiwork-Workers) 1, [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 57 | Primeape | Fighting | 455 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 58 | Growlithe | Fire | 350 | [Kindling](Kindling-Workers) 2 |
 | 58 | Growlithe (Hisui) | Fire/Rock | 350 | [Kindling](Kindling-Workers) 2, [Mining](Mining-Workers) 2 |
 | 59 | Arcanine | Fire | 555 | [Kindling](Kindling-Workers) 4 |
 | 59 | Arcanine (Hisui) | Fire/Rock | 555 | [Kindling](Kindling-Workers) 4, [Mining](Mining-Workers) 4 |
 | 60 | Poliwag | Water | 300 | [Watering](Watering-Workers) 1 |
 | 61 | Poliwhirl | Water | 385 | [Watering](Watering-Workers) 2 |
-| 62 | Poliwrath | Water/Fighting | 510 | [Lumbering](Lumbering-Workers) 1, [Watering](Watering-Workers) 3 |
+| 62 | Poliwrath | Water/Fighting | 510 | [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1, [Watering](Watering-Workers) 3 |
 | 63 | Abra | Psychic | 310 | [Medicine Production](Medicine-Production-Workers) 1 |
 | 64 | Kadabra | Psychic | 400 | [Medicine Production](Medicine-Production-Workers) 2 |
 | 65 | Alakazam | Psychic | 500 | [Medicine Production](Medicine-Production-Workers) 3 |
-| 66 | Machop | Fighting | 305 | [Handiwork](Handiwork-Workers) 1, [Lumbering](Lumbering-Workers) 1 |
-| 67 | Machoke | Fighting | 405 | [Handiwork](Handiwork-Workers) 2, [Lumbering](Lumbering-Workers) 2 |
-| 68 | Machamp | Fighting | 505 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3 |
+| 66 | Machop | Fighting | 305 | [Handiwork](Handiwork-Workers) 1, [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 67 | Machoke | Fighting | 405 | [Handiwork](Handiwork-Workers) 2, [Lumbering](Lumbering-Workers) 2, [Mining](Mining-Workers) 2 |
+| 68 | Machamp | Fighting | 505 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 69 | Bellsprout | Grass/Poison | 300 | [Gathering](Gathering-Workers) 1, [Planting](Planting-Workers) 1 |
 | 70 | Weepinbell | Grass/Poison | 390 | [Gathering](Gathering-Workers) 2, [Planting](Planting-Workers) 2 |
 | 71 | Victreebel | Grass/Poison | 490 | [Gathering](Gathering-Workers) 3, [Planting](Planting-Workers) 3 |
@@ -106,7 +106,7 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 81 | Magnemite | Electric/Steel | 325 | [Generating Electricity](Generating-Electricity-Workers) 1 |
 | 82 | Magneton | Electric/Steel | 465 | [Generating Electricity](Generating-Electricity-Workers) 3 |
 | 83 | Farfetch’d | Normal/Flying | 377 | [Farming](Farming-Workers) 2, [Lumbering](Lumbering-Workers) 2, [Transporting](Transporting-Workers) 2 |
-| 83 | Farfetch’d (Galar) | Fighting | 377 | [Lumbering](Lumbering-Workers) 2 |
+| 83 | Farfetch’d (Galar) | Fighting | 377 | [Lumbering](Lumbering-Workers) 2, [Mining](Mining-Workers) 2 |
 | 84 | Doduo | Normal/Flying | 310 | [Farming](Farming-Workers) 1, [Transporting](Transporting-Workers) 1 |
 | 85 | Dodrio | Normal/Flying | 470 | [Farming](Farming-Workers) 3, [Transporting](Transporting-Workers) 3 |
 | 86 | Seel | Water | 325 | [Watering](Watering-Workers) 1 |
@@ -133,8 +133,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 104 | Cubone | Ground | 320 | [Mining](Mining-Workers) 1 |
 | 105 | Marowak | Ground | 425 | [Mining](Mining-Workers) 2 |
 | 105 | Marowak (Alola) | Fire/Ghost | 425 | [Kindling](Kindling-Workers) 1, [Nether Work](Nether-Workers) 1 |
-| 106 | Hitmonlee | Fighting | 455 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3 |
-| 107 | Hitmonchan | Fighting | 455 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3 |
+| 106 | Hitmonlee | Fighting | 455 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
+| 107 | Hitmonchan | Fighting | 455 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 108 | Lickitung | Normal | 385 | [Farming](Farming-Workers) 2 |
 | 109 | Koffing | Poison | 340 | none |
 | 110 | Weezing | Poison | 490 | none |
@@ -157,9 +157,9 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 126 | Magmar | Fire | 495 | [Kindling](Kindling-Workers) 3 |
 | 127 | Pinsir | Bug | 500 | [Lumbering](Lumbering-Workers) 3 |
 | 128 | Tauros | Normal | 490 | [Farming](Farming-Workers) 3 |
-| 128 | Tauros (Paldea-Aqua) | Fighting/Water | 490 | [Lumbering](Lumbering-Workers) 3, [Watering](Watering-Workers) 3 |
-| 128 | Tauros (Paldea-Blaze) | Fighting/Fire | 490 | [Kindling](Kindling-Workers) 3, [Lumbering](Lumbering-Workers) 3 |
-| 128 | Tauros (Paldea-Combat) | Fighting | 490 | [Lumbering](Lumbering-Workers) 3 |
+| 128 | Tauros (Paldea-Aqua) | Fighting/Water | 490 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3, [Watering](Watering-Workers) 3 |
+| 128 | Tauros (Paldea-Blaze) | Fighting/Fire | 490 | [Kindling](Kindling-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
+| 128 | Tauros (Paldea-Combat) | Fighting | 490 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 129 | Magikarp | Water | 200 | [Watering](Watering-Workers) 1 |
 | 130 | Gyarados | Water/Flying | 540 | [Transporting](Transporting-Workers) 2, [Watering](Watering-Workers) 3 |
 | 131 | Lapras | Water/Ice | 535 | [Cooling](Cooling-Workers) 3, [Watering](Watering-Workers) 3 |
@@ -178,7 +178,7 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 144 | Articuno | Ice/Flying | 580 | [Cooling](Cooling-Workers) 4, [Transporting](Transporting-Workers) 4 |
 | 144 | Articuno (Galar) | Psychic/Flying | 580 | [Medicine Production](Medicine-Production-Workers) 4, [Transporting](Transporting-Workers) 4 |
 | 145 | Zapdos | Electric/Flying | 580 | [Generating Electricity](Generating-Electricity-Workers) 4, [Transporting](Transporting-Workers) 4 |
-| 145 | Zapdos (Galar) | Fighting/Flying | 580 | [Lumbering](Lumbering-Workers) 4, [Transporting](Transporting-Workers) 4 |
+| 145 | Zapdos (Galar) | Fighting/Flying | 580 | [Lumbering](Lumbering-Workers) 4, [Mining](Mining-Workers) 4, [Transporting](Transporting-Workers) 4 |
 | 146 | Moltres | Fire/Flying | 580 | [Kindling](Kindling-Workers) 4, [Transporting](Transporting-Workers) 4 |
 | 146 | Moltres (Galar) | Dark/Flying | 580 | [Transporting](Transporting-Workers) 4 |
 | 147 | Dratini | Dragon | 300 | none |
@@ -252,9 +252,9 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 211 | Qwilfish (Hisui) | Dark/Poison | 440 | none |
 | 212 | Scizor | Bug/Steel | 500 | [Lumbering](Lumbering-Workers) 3 |
 | 213 | Shuckle | Bug/Rock | 505 | [Farming](Farming-Workers) 3, [Mining](Mining-Workers) 3 |
-| 214 | Heracross | Bug/Fighting | 500 | [Lumbering](Lumbering-Workers) 3 |
+| 214 | Heracross | Bug/Fighting | 500 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 215 | Sneasel | Dark/Ice | 430 | [Cooling](Cooling-Workers) 2 |
-| 215 | Sneasel (Hisui) | Fighting/Poison | 430 | [Lumbering](Lumbering-Workers) 2 |
+| 215 | Sneasel (Hisui) | Fighting/Poison | 430 | [Lumbering](Lumbering-Workers) 2, [Mining](Mining-Workers) 2 |
 | 216 | Teddiursa | Normal | 330 | [Farming](Farming-Workers) 1 |
 | 217 | Ursaring | Normal | 500 | [Farming](Farming-Workers) 3 |
 | 218 | Slugma | Fire | 250 | [Kindling](Kindling-Workers) 1 |
@@ -276,8 +276,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 233 | Porygon2 | Normal | 515 | [Farming](Farming-Workers) 3 |
 | 234 | Stantler | Normal | 465 | [Farming](Farming-Workers) 3 |
 | 235 | Smeargle | Normal | 250 | [Farming](Farming-Workers) 1 |
-| 236 | Tyrogue | Fighting | 210 | [Lumbering](Lumbering-Workers) 1 |
-| 237 | Hitmontop | Fighting | 455 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3 |
+| 236 | Tyrogue | Fighting | 210 | [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 237 | Hitmontop | Fighting | 455 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 238 | Smoochum | Ice/Psychic | 305 | [Cooling](Cooling-Workers) 1, [Medicine Production](Medicine-Production-Workers) 1 |
 | 239 | Elekid | Electric | 360 | [Generating Electricity](Generating-Electricity-Workers) 2 |
 | 240 | Magby | Fire | 365 | [Kindling](Kindling-Workers) 2 |
@@ -292,8 +292,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 253 | Grovyle | Grass | 405 | [Gathering](Gathering-Workers) 2, [Lumbering](Lumbering-Workers) 2, [Planting](Planting-Workers) 2 |
 | 254 | Sceptile | Grass | 530 | [Gathering](Gathering-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Planting](Planting-Workers) 3 |
 | 255 | Torchic | Fire | 310 | [Kindling](Kindling-Workers) 1 |
-| 256 | Combusken | Fire/Fighting | 405 | [Kindling](Kindling-Workers) 2, [Lumbering](Lumbering-Workers) 1 |
-| 257 | Blaziken | Fire/Fighting | 530 | [Kindling](Kindling-Workers) 3, [Lumbering](Lumbering-Workers) 2 |
+| 256 | Combusken | Fire/Fighting | 405 | [Kindling](Kindling-Workers) 2, [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 257 | Blaziken | Fire/Fighting | 530 | [Kindling](Kindling-Workers) 3, [Lumbering](Lumbering-Workers) 2, [Mining](Mining-Workers) 2 |
 | 258 | Mudkip | Water | 310 | [Watering](Watering-Workers) 1 |
 | 259 | Marshtomp | Water/Ground | 405 | [Mining](Mining-Workers) 1, [Watering](Watering-Workers) 2 |
 | 260 | Swampert | Water/Ground | 535 | [Mining](Mining-Workers) 2, [Watering](Watering-Workers) 3 |
@@ -322,7 +322,7 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 283 | Surskit | Bug/Water | 269 | [Watering](Watering-Workers) 1 |
 | 284 | Masquerain | Bug/Flying | 454 | [Transporting](Transporting-Workers) 2 |
 | 285 | Shroomish | Grass | 295 | [Gathering](Gathering-Workers) 1, [Planting](Planting-Workers) 1 |
-| 286 | Breloom | Grass/Fighting | 460 | [Gathering](Gathering-Workers) 3, [Lumbering](Lumbering-Workers) 2, [Planting](Planting-Workers) 3 |
+| 286 | Breloom | Grass/Fighting | 460 | [Gathering](Gathering-Workers) 3, [Lumbering](Lumbering-Workers) 2, [Mining](Mining-Workers) 2, [Planting](Planting-Workers) 3 |
 | 287 | Slakoth | Normal | 280 | [Farming](Farming-Workers) 1, [Handiwork](Handiwork-Workers) 1 |
 | 288 | Vigoroth | Normal | 440 | [Farming](Farming-Workers) 2, [Handiwork](Handiwork-Workers) 2 |
 | 289 | Slaking | Normal | 670 | [Farming](Farming-Workers) 5, [Handiwork](Handiwork-Workers) 5 |
@@ -332,8 +332,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 293 | Whismur | Normal | 240 | [Farming](Farming-Workers) 1 |
 | 294 | Loudred | Normal | 360 | [Farming](Farming-Workers) 2 |
 | 295 | Exploud | Normal | 490 | [Farming](Farming-Workers) 3 |
-| 296 | Makuhita | Fighting | 237 | [Handiwork](Handiwork-Workers) 1, [Lumbering](Lumbering-Workers) 1 |
-| 297 | Hariyama | Fighting | 474 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3 |
+| 296 | Makuhita | Fighting | 237 | [Handiwork](Handiwork-Workers) 1, [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 297 | Hariyama | Fighting | 474 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 298 | Azurill | Normal/Fairy | 190 | [Farming](Farming-Workers) 1 |
 | 299 | Nosepass | Rock | 375 | [Mining](Mining-Workers) 2 |
 | 300 | Skitty | Normal | 260 | [Farming](Farming-Workers) 1 |
@@ -343,8 +343,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 304 | Aron | Steel/Rock | 330 | [Mining](Mining-Workers) 1 |
 | 305 | Lairon | Steel/Rock | 430 | [Mining](Mining-Workers) 2 |
 | 306 | Aggron | Steel/Rock | 530 | [Mining](Mining-Workers) 3 |
-| 307 | Meditite | Fighting/Psychic | 280 | [Lumbering](Lumbering-Workers) 1, [Medicine Production](Medicine-Production-Workers) 1 |
-| 308 | Medicham | Fighting/Psychic | 410 | [Lumbering](Lumbering-Workers) 2, [Medicine Production](Medicine-Production-Workers) 2 |
+| 307 | Meditite | Fighting/Psychic | 280 | [Lumbering](Lumbering-Workers) 1, [Medicine Production](Medicine-Production-Workers) 1, [Mining](Mining-Workers) 1 |
+| 308 | Medicham | Fighting/Psychic | 410 | [Lumbering](Lumbering-Workers) 2, [Medicine Production](Medicine-Production-Workers) 2, [Mining](Mining-Workers) 2 |
 | 309 | Electrike | Electric | 295 | [Generating Electricity](Generating-Electricity-Workers) 1 |
 | 310 | Manectric | Electric | 475 | [Generating Electricity](Generating-Electricity-Workers) 3 |
 | 311 | Plusle | Electric | 405 | [Generating Electricity](Generating-Electricity-Workers) 2 |
@@ -420,8 +420,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 388 | Grotle | Grass | 405 | [Gathering](Gathering-Workers) 2, [Planting](Planting-Workers) 2 |
 | 389 | Torterra | Grass/Ground | 525 | [Gathering](Gathering-Workers) 3, [Mining](Mining-Workers) 1, [Planting](Planting-Workers) 3 |
 | 390 | Chimchar | Fire | 309 | [Kindling](Kindling-Workers) 1 |
-| 391 | Monferno | Fire/Fighting | 405 | [Handiwork](Handiwork-Workers) 2, [Kindling](Kindling-Workers) 2, [Lumbering](Lumbering-Workers) 1 |
-| 392 | Infernape | Fire/Fighting | 534 | [Handiwork](Handiwork-Workers) 3, [Kindling](Kindling-Workers) 3, [Lumbering](Lumbering-Workers) 2 |
+| 391 | Monferno | Fire/Fighting | 405 | [Handiwork](Handiwork-Workers) 2, [Kindling](Kindling-Workers) 2, [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 392 | Infernape | Fire/Fighting | 534 | [Handiwork](Handiwork-Workers) 3, [Kindling](Kindling-Workers) 3, [Lumbering](Lumbering-Workers) 2, [Mining](Mining-Workers) 2 |
 | 393 | Piplup | Water | 314 | [Watering](Watering-Workers) 1 |
 | 394 | Prinplup | Water | 405 | [Watering](Watering-Workers) 2 |
 | 395 | Empoleon | Water/Steel | 530 | [Watering](Watering-Workers) 3 |
@@ -478,14 +478,14 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 444 | Gabite | Dragon/Ground | 410 | [Mining](Mining-Workers) 2 |
 | 445 | Garchomp | Dragon/Ground | 600 | [Mining](Mining-Workers) 4 |
 | 446 | Munchlax | Normal | 390 | [Farming](Farming-Workers) 2 |
-| 447 | Riolu | Fighting | 285 | [Handiwork](Handiwork-Workers) 1, [Lumbering](Lumbering-Workers) 1 |
-| 448 | Lucario | Fighting/Steel | 525 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3 |
+| 447 | Riolu | Fighting | 285 | [Handiwork](Handiwork-Workers) 1, [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 448 | Lucario | Fighting/Steel | 525 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 449 | Hippopotas | Ground | 330 | [Mining](Mining-Workers) 1 |
 | 450 | Hippowdon | Ground | 525 | [Mining](Mining-Workers) 3 |
 | 451 | Skorupi | Poison/Bug | 330 | none |
 | 452 | Drapion | Poison/Dark | 500 | none |
-| 453 | Croagunk | Poison/Fighting | 300 | [Lumbering](Lumbering-Workers) 1 |
-| 454 | Toxicroak | Poison/Fighting | 490 | [Lumbering](Lumbering-Workers) 3 |
+| 453 | Croagunk | Poison/Fighting | 300 | [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 454 | Toxicroak | Poison/Fighting | 490 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 455 | Carnivine | Grass | 454 | [Gathering](Gathering-Workers) 3, [Planting](Planting-Workers) 3 |
 | 456 | Finneon | Water | 330 | [Watering](Watering-Workers) 1 |
 | 457 | Lumineon | Water | 460 | [Watering](Watering-Workers) 3 |
@@ -506,7 +506,7 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 472 | Gliscor | Ground/Flying | 510 | [Mining](Mining-Workers) 3, [Transporting](Transporting-Workers) 3 |
 | 473 | Mamoswine | Ice/Ground | 530 | [Cooling](Cooling-Workers) 3, [Mining](Mining-Workers) 3 |
 | 474 | Porygon-Z | Normal | 535 | [Farming](Farming-Workers) 3 |
-| 475 | Gallade | Psychic/Fighting | 518 | [Lumbering](Lumbering-Workers) 1, [Medicine Production](Medicine-Production-Workers) 3 |
+| 475 | Gallade | Psychic/Fighting | 518 | [Lumbering](Lumbering-Workers) 1, [Medicine Production](Medicine-Production-Workers) 3, [Mining](Mining-Workers) 1 |
 | 476 | Probopass | Rock/Steel | 525 | [Mining](Mining-Workers) 3 |
 | 477 | Dusknoir | Ghost | 525 | [Nether Work](Nether-Workers) 3 |
 | 478 | Froslass | Ice/Ghost | 480 | [Cooling](Cooling-Workers) 3, [Nether Work](Nether-Workers) 2 |
@@ -521,8 +521,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 496 | Servine | Grass | 413 | [Gathering](Gathering-Workers) 2, [Planting](Planting-Workers) 2 |
 | 497 | Serperior | Grass | 528 | [Gathering](Gathering-Workers) 3, [Planting](Planting-Workers) 3 |
 | 498 | Tepig | Fire | 308 | [Kindling](Kindling-Workers) 1 |
-| 499 | Pignite | Fire/Fighting | 418 | [Kindling](Kindling-Workers) 2, [Lumbering](Lumbering-Workers) 1 |
-| 500 | Emboar | Fire/Fighting | 528 | [Kindling](Kindling-Workers) 3, [Lumbering](Lumbering-Workers) 2 |
+| 499 | Pignite | Fire/Fighting | 418 | [Kindling](Kindling-Workers) 2, [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 500 | Emboar | Fire/Fighting | 528 | [Kindling](Kindling-Workers) 3, [Lumbering](Lumbering-Workers) 2, [Mining](Mining-Workers) 2 |
 | 501 | Oshawott | Water | 308 | [Watering](Watering-Workers) 1 |
 | 502 | Dewott | Water | 413 | [Watering](Watering-Workers) 2 |
 | 503 | Samurott | Water | 528 | [Watering](Watering-Workers) 3 |
@@ -554,14 +554,14 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 529 | Drilbur | Ground | 328 | [Mining](Mining-Workers) 1 |
 | 530 | Excadrill | Ground/Steel | 508 | [Mining](Mining-Workers) 3 |
 | 531 | Audino | Normal | 445 | [Farming](Farming-Workers) 2 |
-| 532 | Timburr | Fighting | 305 | [Handiwork](Handiwork-Workers) 1, [Lumbering](Lumbering-Workers) 1 |
-| 533 | Gurdurr | Fighting | 405 | [Handiwork](Handiwork-Workers) 2, [Lumbering](Lumbering-Workers) 2 |
-| 534 | Conkeldurr | Fighting | 505 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3 |
+| 532 | Timburr | Fighting | 305 | [Handiwork](Handiwork-Workers) 1, [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 533 | Gurdurr | Fighting | 405 | [Handiwork](Handiwork-Workers) 2, [Lumbering](Lumbering-Workers) 2, [Mining](Mining-Workers) 2 |
+| 534 | Conkeldurr | Fighting | 505 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 535 | Tympole | Water | 294 | [Watering](Watering-Workers) 1 |
 | 536 | Palpitoad | Water/Ground | 384 | [Mining](Mining-Workers) 1, [Watering](Watering-Workers) 2 |
 | 537 | Seismitoad | Water/Ground | 509 | [Mining](Mining-Workers) 2, [Watering](Watering-Workers) 3 |
-| 538 | Throh | Fighting | 465 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3 |
-| 539 | Sawk | Fighting | 465 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3 |
+| 538 | Throh | Fighting | 465 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
+| 539 | Sawk | Fighting | 465 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 540 | Sewaddle | Bug/Grass | 310 | [Gathering](Gathering-Workers) 1, [Planting](Planting-Workers) 1 |
 | 541 | Swadloon | Bug/Grass | 380 | [Gathering](Gathering-Workers) 2, [Planting](Planting-Workers) 2 |
 | 542 | Leavanny | Bug/Grass | 500 | [Gathering](Gathering-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Planting](Planting-Workers) 3 |
@@ -572,7 +572,7 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 547 | Whimsicott | Grass/Fairy | 480 | [Gathering](Gathering-Workers) 3, [Planting](Planting-Workers) 3 |
 | 548 | Petilil | Grass | 280 | [Gathering](Gathering-Workers) 1, [Planting](Planting-Workers) 1 |
 | 549 | Lilligant | Grass | 480 | [Gathering](Gathering-Workers) 3, [Planting](Planting-Workers) 3 |
-| 549 | Lilligant (Hisui) | Grass/Fighting | 480 | [Gathering](Gathering-Workers) 3, [Lumbering](Lumbering-Workers) 2, [Planting](Planting-Workers) 3 |
+| 549 | Lilligant (Hisui) | Grass/Fighting | 480 | [Gathering](Gathering-Workers) 3, [Lumbering](Lumbering-Workers) 2, [Mining](Mining-Workers) 2, [Planting](Planting-Workers) 3 |
 | 550 | Basculin | Water | 460 | [Watering](Watering-Workers) 3 |
 | 551 | Sandile | Ground/Dark | 292 | [Mining](Mining-Workers) 1 |
 | 552 | Krokorok | Ground/Dark | 351 | [Mining](Mining-Workers) 2 |
@@ -584,8 +584,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 556 | Maractus | Grass | 461 | [Gathering](Gathering-Workers) 3, [Planting](Planting-Workers) 3 |
 | 557 | Dwebble | Bug/Rock | 325 | [Mining](Mining-Workers) 1 |
 | 558 | Crustle | Bug/Rock | 485 | [Mining](Mining-Workers) 3 |
-| 559 | Scraggy | Dark/Fighting | 348 | [Lumbering](Lumbering-Workers) 1 |
-| 560 | Scrafty | Dark/Fighting | 488 | [Lumbering](Lumbering-Workers) 3 |
+| 559 | Scraggy | Dark/Fighting | 348 | [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 560 | Scrafty | Dark/Fighting | 488 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 561 | Sigilyph | Psychic/Flying | 490 | [Medicine Production](Medicine-Production-Workers) 3, [Transporting](Transporting-Workers) 3 |
 | 562 | Yamask | Ghost | 303 | [Nether Work](Nether-Workers) 1 |
 | 562 | Yamask (Galar) | Ground/Ghost | 303 | [Mining](Mining-Workers) 1, [Nether Work](Nether-Workers) 1 |
@@ -648,8 +648,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 617 | Accelgor | Bug | 495 | none |
 | 618 | Stunfisk | Ground/Electric | 471 | [Generating Electricity](Generating-Electricity-Workers) 3, [Mining](Mining-Workers) 3 |
 | 618 | Stunfisk (Galar) | Ground/Steel | 471 | [Mining](Mining-Workers) 3 |
-| 619 | Mienfoo | Fighting | 350 | [Lumbering](Lumbering-Workers) 2 |
-| 620 | Mienshao | Fighting | 510 | [Lumbering](Lumbering-Workers) 3 |
+| 619 | Mienfoo | Fighting | 350 | [Lumbering](Lumbering-Workers) 2, [Mining](Mining-Workers) 2 |
+| 620 | Mienshao | Fighting | 510 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 621 | Druddigon | Dragon | 485 | none |
 | 622 | Golett | Ground/Ghost | 303 | [Mining](Mining-Workers) 1, [Nether Work](Nether-Workers) 1 |
 | 623 | Golurk | Ground/Ghost | 483 | [Mining](Mining-Workers) 3, [Nether Work](Nether-Workers) 3 |
@@ -668,7 +668,7 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 637 | Volcarona | Bug/Fire | 550 | [Kindling](Kindling-Workers) 4 |
 | 650 | Chespin | Grass | 313 | [Gathering](Gathering-Workers) 1, [Planting](Planting-Workers) 1 |
 | 651 | Quilladin | Grass | 405 | [Gathering](Gathering-Workers) 2, [Planting](Planting-Workers) 2 |
-| 652 | Chesnaught | Grass/Fighting | 530 | [Gathering](Gathering-Workers) 3, [Lumbering](Lumbering-Workers) 1, [Planting](Planting-Workers) 3 |
+| 652 | Chesnaught | Grass/Fighting | 530 | [Gathering](Gathering-Workers) 3, [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1, [Planting](Planting-Workers) 3 |
 | 653 | Fennekin | Fire | 307 | [Kindling](Kindling-Workers) 1 |
 | 654 | Braixen | Fire | 409 | [Kindling](Kindling-Workers) 2 |
 | 655 | Delphox | Fire/Psychic | 534 | [Kindling](Kindling-Workers) 3, [Medicine Production](Medicine-Production-Workers) 1 |
@@ -690,8 +690,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 671 | Florges | Fairy | 552 | none |
 | 672 | Skiddo | Grass | 350 | [Gathering](Gathering-Workers) 2, [Planting](Planting-Workers) 2 |
 | 673 | Gogoat | Grass | 531 | [Gathering](Gathering-Workers) 3, [Planting](Planting-Workers) 3 |
-| 674 | Pancham | Fighting | 348 | [Handiwork](Handiwork-Workers) 1, [Lumbering](Lumbering-Workers) 1 |
-| 675 | Pangoro | Fighting/Dark | 495 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3 |
+| 674 | Pancham | Fighting | 348 | [Handiwork](Handiwork-Workers) 1, [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 675 | Pangoro | Fighting/Dark | 495 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 676 | Furfrou | Normal | 472 | [Farming](Farming-Workers) 3 |
 | 677 | Espurr | Psychic | 355 | [Medicine Production](Medicine-Production-Workers) 2 |
 | 678 | Meowstic | Psychic | 466 | [Medicine Production](Medicine-Production-Workers) 3 |
@@ -717,7 +717,7 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 698 | Amaura | Rock/Ice | 362 | [Cooling](Cooling-Workers) 2, [Mining](Mining-Workers) 2 |
 | 699 | Aurorus | Rock/Ice | 521 | [Cooling](Cooling-Workers) 3, [Mining](Mining-Workers) 3 |
 | 700 | Sylveon | Fairy | 525 | none |
-| 701 | Hawlucha | Fighting/Flying | 500 | [Lumbering](Lumbering-Workers) 3, [Transporting](Transporting-Workers) 3 |
+| 701 | Hawlucha | Fighting/Flying | 500 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3, [Transporting](Transporting-Workers) 3 |
 | 702 | Dedenne | Electric/Fairy | 431 | [Generating Electricity](Generating-Electricity-Workers) 2 |
 | 703 | Carbink | Rock/Fairy | 500 | [Mining](Mining-Workers) 3 |
 | 704 | Goomy | Dragon | 300 | none |
@@ -737,7 +737,7 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 722 | Rowlet | Grass/Flying | 320 | [Gathering](Gathering-Workers) 1, [Planting](Planting-Workers) 1, [Transporting](Transporting-Workers) 1 |
 | 723 | Dartrix | Grass/Flying | 420 | [Gathering](Gathering-Workers) 2, [Planting](Planting-Workers) 2, [Transporting](Transporting-Workers) 2 |
 | 724 | Decidueye | Grass/Ghost | 530 | [Gathering](Gathering-Workers) 3, [Nether Work](Nether-Workers) 1, [Planting](Planting-Workers) 3 |
-| 724 | Decidueye (Hisui) | Grass/Fighting | 530 | [Gathering](Gathering-Workers) 3, [Lumbering](Lumbering-Workers) 1, [Planting](Planting-Workers) 3 |
+| 724 | Decidueye (Hisui) | Grass/Fighting | 530 | [Gathering](Gathering-Workers) 3, [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1, [Planting](Planting-Workers) 3 |
 | 725 | Litten | Fire | 320 | [Kindling](Kindling-Workers) 1 |
 | 726 | Torracat | Fire | 420 | [Kindling](Kindling-Workers) 2 |
 | 727 | Incineroar | Fire/Dark | 530 | [Kindling](Kindling-Workers) 3 |
@@ -752,8 +752,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 736 | Grubbin | Bug | 300 | none |
 | 737 | Charjabug | Bug/Electric | 400 | [Generating Electricity](Generating-Electricity-Workers) 1 |
 | 738 | Vikavolt | Bug/Electric | 500 | [Generating Electricity](Generating-Electricity-Workers) 2 |
-| 739 | Crabrawler | Fighting | 338 | [Lumbering](Lumbering-Workers) 1 |
-| 740 | Crabominable | Fighting/Ice | 478 | [Cooling](Cooling-Workers) 2, [Lumbering](Lumbering-Workers) 3 |
+| 739 | Crabrawler | Fighting | 338 | [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 740 | Crabominable | Fighting/Ice | 478 | [Cooling](Cooling-Workers) 2, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 742 | Cutiefly | Bug/Fairy | 304 | none |
 | 743 | Ribombee | Bug/Fairy | 464 | none |
 | 744 | Rockruff | Rock | 280 | [Mining](Mining-Workers) 1 |
@@ -771,8 +771,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 756 | Shiinotic | Grass/Fairy | 405 | [Gathering](Gathering-Workers) 2, [Planting](Planting-Workers) 2 |
 | 757 | Salandit | Poison/Fire | 320 | [Kindling](Kindling-Workers) 1 |
 | 758 | Salazzle | Poison/Fire | 480 | [Kindling](Kindling-Workers) 3 |
-| 759 | Stufful | Normal/Fighting | 340 | [Farming](Farming-Workers) 1, [Lumbering](Lumbering-Workers) 1 |
-| 760 | Bewear | Normal/Fighting | 500 | [Farming](Farming-Workers) 3, [Lumbering](Lumbering-Workers) 3 |
+| 759 | Stufful | Normal/Fighting | 340 | [Farming](Farming-Workers) 1, [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 760 | Bewear | Normal/Fighting | 500 | [Farming](Farming-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 761 | Bounsweet | Grass | 210 | [Gathering](Gathering-Workers) 1, [Planting](Planting-Workers) 1 |
 | 762 | Steenee | Grass | 290 | [Gathering](Gathering-Workers) 1, [Planting](Planting-Workers) 1 |
 | 763 | Tsareena | Grass | 510 | [Gathering](Gathering-Workers) 3, [Planting](Planting-Workers) 3 |
@@ -792,8 +792,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 780 | Drampa | Normal/Dragon | 485 | [Farming](Farming-Workers) 3 |
 | 781 | Dhelmise | Ghost/Grass | 517 | [Gathering](Gathering-Workers) 3, [Nether Work](Nether-Workers) 3, [Planting](Planting-Workers) 3 |
 | 782 | Jangmo-o | Dragon | 300 | none |
-| 783 | Hakamo-o | Dragon/Fighting | 420 | [Lumbering](Lumbering-Workers) 1 |
-| 784 | Kommo-o | Dragon/Fighting | 600 | [Lumbering](Lumbering-Workers) 3 |
+| 783 | Hakamo-o | Dragon/Fighting | 420 | [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 784 | Kommo-o | Dragon/Fighting | 600 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 803 | Poipole | Poison | 420 | none |
 | 804 | Naganadel | Poison/Dragon | 540 | none |
 | 810 | Grookey | Grass | 310 | [Gathering](Gathering-Workers) 1, [Planting](Planting-Workers) 1 |
@@ -835,8 +835,8 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 849 | Toxtricity | Electric/Poison | 502 | [Generating Electricity](Generating-Electricity-Workers) 3 |
 | 850 | Sizzlipede | Fire/Bug | 305 | [Kindling](Kindling-Workers) 1 |
 | 851 | Centiskorch | Fire/Bug | 525 | [Kindling](Kindling-Workers) 3 |
-| 852 | Clobbopus | Fighting | 310 | [Lumbering](Lumbering-Workers) 1 |
-| 853 | Grapploct | Fighting | 480 | [Lumbering](Lumbering-Workers) 3 |
+| 852 | Clobbopus | Fighting | 310 | [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1 |
+| 853 | Grapploct | Fighting | 480 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 854 | Sinistea | Ghost | 308 | [Nether Work](Nether-Workers) 1 |
 | 855 | Polteageist | Ghost | 508 | [Nether Work](Nether-Workers) 3 |
 | 856 | Hatenna | Psychic | 265 | [Medicine Production](Medicine-Production-Workers) 1 |
@@ -848,12 +848,12 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 862 | Obstagoon | Dark/Normal | 520 | [Farming](Farming-Workers) 3 |
 | 863 | Perrserker | Steel | 440 | none |
 | 864 | Cursola | Ghost | 510 | [Nether Work](Nether-Workers) 3 |
-| 865 | Sirfetch’d | Fighting | 507 | [Lumbering](Lumbering-Workers) 3 |
+| 865 | Sirfetch’d | Fighting | 507 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 866 | Mr. Rime | Ice/Psychic | 520 | [Cooling](Cooling-Workers) 2, [Medicine Production](Medicine-Production-Workers) 3 |
 | 867 | Runerigus | Ground/Ghost | 483 | [Mining](Mining-Workers) 3, [Nether Work](Nether-Workers) 3 |
 | 868 | Milcery | Fairy | 270 | none |
 | 869 | Alcremie | Fairy | 495 | none |
-| 870 | Falinks | Fighting | 470 | [Lumbering](Lumbering-Workers) 3 |
+| 870 | Falinks | Fighting | 470 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 871 | Pincurchin | Electric | 435 | [Generating Electricity](Generating-Electricity-Workers) 2 |
 | 872 | Snom | Ice/Bug | 185 | [Cooling](Cooling-Workers) 1 |
 | 873 | Frosmoth | Ice/Bug | 475 | [Cooling](Cooling-Workers) 3 |
@@ -879,7 +879,7 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 900 | Kleavor | Bug/Rock | 500 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 2 |
 | 901 | Ursaluna | Ground/Normal | 550 | [Farming](Farming-Workers) 4, [Mining](Mining-Workers) 2 |
 | 902 | Basculegion | Water/Ghost | 530 | [Nether Work](Nether-Workers) 2, [Watering](Watering-Workers) 3 |
-| 903 | Sneasler | Fighting/Poison | 510 | [Lumbering](Lumbering-Workers) 3 |
+| 903 | Sneasler | Fighting/Poison | 510 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3 |
 | 904 | Overqwil | Dark/Poison | 510 | none |
 | 906 | Sprigatito | Grass | 310 | [Gathering](Gathering-Workers) 1, [Planting](Planting-Workers) 1 |
 | 907 | Floragato | Grass | 410 | [Gathering](Gathering-Workers) 2, [Planting](Planting-Workers) 2 |
@@ -889,7 +889,7 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 911 | Skeledirge | Fire/Ghost | 530 | [Kindling](Kindling-Workers) 3, [Nether Work](Nether-Workers) 1 |
 | 912 | Quaxly | Water | 310 | [Watering](Watering-Workers) 1 |
 | 913 | Quaxwell | Water | 410 | [Watering](Watering-Workers) 2 |
-| 914 | Quaquaval | Water/Fighting | 530 | [Lumbering](Lumbering-Workers) 1, [Watering](Watering-Workers) 3 |
+| 914 | Quaquaval | Water/Fighting | 530 | [Lumbering](Lumbering-Workers) 1, [Mining](Mining-Workers) 1, [Watering](Watering-Workers) 3 |
 | 915 | Lechonk | Normal | 254 | [Farming](Farming-Workers) 1 |
 | 916 | Oinkologne | Normal | 489 | [Farming](Farming-Workers) 3 |
 | 917 | Tarountula | Bug | 210 | none |
@@ -944,13 +944,13 @@ Every Pokémon in Cobblemon 1.8.4, with the work skills it has and its level at 
 | 970 | Glimmora | Rock/Poison | 525 | [Mining](Mining-Workers) 3 |
 | 971 | Greavard | Ghost | 290 | [Nether Work](Nether-Workers) 1 |
 | 972 | Houndstone | Ghost | 488 | [Nether Work](Nether-Workers) 3 |
-| 973 | Flamigo | Flying/Fighting | 500 | [Lumbering](Lumbering-Workers) 3, [Transporting](Transporting-Workers) 3 |
+| 973 | Flamigo | Flying/Fighting | 500 | [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3, [Transporting](Transporting-Workers) 3 |
 | 974 | Cetoddle | Ice | 334 | [Cooling](Cooling-Workers) 1 |
 | 975 | Cetitan | Ice | 521 | [Cooling](Cooling-Workers) 3 |
 | 976 | Veluza | Water/Psychic | 478 | [Medicine Production](Medicine-Production-Workers) 3, [Watering](Watering-Workers) 3 |
 | 977 | Dondozo | Water | 530 | [Watering](Watering-Workers) 3 |
 | 978 | Tatsugiri | Dragon/Water | 475 | [Watering](Watering-Workers) 3 |
-| 979 | Annihilape | Fighting/Ghost | 535 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Nether Work](Nether-Workers) 1 |
+| 979 | Annihilape | Fighting/Ghost | 535 | [Handiwork](Handiwork-Workers) 3, [Lumbering](Lumbering-Workers) 3, [Mining](Mining-Workers) 3, [Nether Work](Nether-Workers) 1 |
 | 980 | Clodsire | Poison/Ground | 430 | [Mining](Mining-Workers) 2 |
 | 981 | Farigiraf | Normal/Psychic | 520 | [Farming](Farming-Workers) 3, [Medicine Production](Medicine-Production-Workers) 3 |
 | 982 | Dudunsparce | Normal | 520 | [Farming](Farming-Workers) 3 |

@@ -2,7 +2,7 @@
 
 # Who can do Mining
 
-**From types:** Ground, Rock. **Species with an entry of their own:** 0. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+**From types:** Fighting, Ground, Rock. **Species with an entry of their own:** 0. Levels are explained on [Suitabilities](Suitabilities#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|
@@ -12,24 +12,37 @@
 | 34 | Nidoking | Poison/Ground | 505 | 1 | Ground type |
 | 50 | Diglett | Ground | 265 | 1 | Ground type |
 | 51 | Dugtrio | Ground | 425 | 2 | Ground type |
+| 56 | Mankey | Fighting | 305 | 1 | Fighting type |
+| 57 | Primeape | Fighting | 455 | 3 | Fighting type |
 | 58 | Growlithe (Hisui) | Fire/Rock | 350 | 2 | Rock type |
 | 59 | Arcanine (Hisui) | Fire/Rock | 555 | 4 | Rock type |
+| 62 | Poliwrath | Water/Fighting | 510 | 1 | Fighting type |
+| 66 | Machop | Fighting | 305 | 1 | Fighting type |
+| 67 | Machoke | Fighting | 405 | 2 | Fighting type |
+| 68 | Machamp | Fighting | 505 | 3 | Fighting type |
 | 74 | Geodude | Rock/Ground | 300 | 1 | Rock, Ground type |
 | 74 | Geodude (Alola) | Rock/Electric | 300 | 1 | Rock type |
 | 75 | Graveler | Rock/Ground | 390 | 2 | Rock, Ground type |
 | 75 | Graveler (Alola) | Rock/Electric | 390 | 2 | Rock type |
 | 76 | Golem | Rock/Ground | 495 | 3 | Rock, Ground type |
 | 76 | Golem (Alola) | Rock/Electric | 495 | 3 | Rock type |
+| 83 | Farfetch’d (Galar) | Fighting | 377 | 2 | Fighting type |
 | 95 | Onix | Rock/Ground | 385 | 2 | Rock, Ground type |
 | 104 | Cubone | Ground | 320 | 1 | Ground type |
 | 105 | Marowak | Ground | 425 | 2 | Ground type |
+| 106 | Hitmonlee | Fighting | 455 | 3 | Fighting type |
+| 107 | Hitmonchan | Fighting | 455 | 3 | Fighting type |
 | 111 | Rhyhorn | Ground/Rock | 345 | 1 | Ground, Rock type |
 | 112 | Rhydon | Ground/Rock | 485 | 3 | Ground, Rock type |
+| 128 | Tauros (Paldea-Aqua) | Fighting/Water | 490 | 3 | Fighting type |
+| 128 | Tauros (Paldea-Blaze) | Fighting/Fire | 490 | 3 | Fighting type |
+| 128 | Tauros (Paldea-Combat) | Fighting | 490 | 3 | Fighting type |
 | 138 | Omanyte | Rock/Water | 355 | 2 | Rock type |
 | 139 | Omastar | Rock/Water | 495 | 3 | Rock type |
 | 140 | Kabuto | Rock/Water | 355 | 2 | Rock type |
 | 141 | Kabutops | Rock/Water | 495 | 3 | Rock type |
 | 142 | Aerodactyl | Rock/Flying | 515 | 3 | Rock type |
+| 145 | Zapdos (Galar) | Fighting/Flying | 580 | 4 | Fighting type |
 | 185 | Sudowoodo | Rock | 410 | 2 | Rock type |
 | 194 | Wooper | Water/Ground | 210 | 1 | Ground type |
 | 194 | Wooper (Paldea) | Poison/Ground | 210 | 1 | Ground type |
@@ -37,22 +50,33 @@
 | 207 | Gligar | Ground/Flying | 430 | 2 | Ground type |
 | 208 | Steelix | Steel/Ground | 510 | 3 | Ground type |
 | 213 | Shuckle | Bug/Rock | 505 | 3 | Rock type |
+| 214 | Heracross | Bug/Fighting | 500 | 3 | Fighting type |
+| 215 | Sneasel (Hisui) | Fighting/Poison | 430 | 2 | Fighting type |
 | 219 | Magcargo | Fire/Rock | 430 | 1 | Rock type |
 | 220 | Swinub | Ice/Ground | 250 | 1 | Ground type |
 | 221 | Piloswine | Ice/Ground | 450 | 3 | Ground type |
 | 222 | Corsola | Water/Rock | 410 | 2 | Rock type |
 | 231 | Phanpy | Ground | 330 | 1 | Ground type |
 | 232 | Donphan | Ground | 500 | 3 | Ground type |
+| 236 | Tyrogue | Fighting | 210 | 1 | Fighting type |
+| 237 | Hitmontop | Fighting | 455 | 3 | Fighting type |
 | 246 | Larvitar | Rock/Ground | 300 | 1 | Rock, Ground type |
 | 247 | Pupitar | Rock/Ground | 410 | 2 | Rock, Ground type |
 | 248 | Tyranitar | Rock/Dark | 600 | 4 | Rock type |
+| 256 | Combusken | Fire/Fighting | 405 | 1 | Fighting type |
+| 257 | Blaziken | Fire/Fighting | 530 | 2 | Fighting type |
 | 259 | Marshtomp | Water/Ground | 405 | 1 | Ground type |
 | 260 | Swampert | Water/Ground | 535 | 2 | Ground type |
+| 286 | Breloom | Grass/Fighting | 460 | 2 | Fighting type |
 | 290 | Nincada | Bug/Ground | 266 | 1 | Ground type |
+| 296 | Makuhita | Fighting | 237 | 1 | Fighting type |
+| 297 | Hariyama | Fighting | 474 | 3 | Fighting type |
 | 299 | Nosepass | Rock | 375 | 2 | Rock type |
 | 304 | Aron | Steel/Rock | 330 | 1 | Rock type |
 | 305 | Lairon | Steel/Rock | 430 | 2 | Rock type |
 | 306 | Aggron | Steel/Rock | 530 | 3 | Rock type |
+| 307 | Meditite | Fighting/Psychic | 280 | 1 | Fighting type |
+| 308 | Medicham | Fighting/Psychic | 410 | 2 | Fighting type |
 | 322 | Numel | Fire/Ground | 305 | 1 | Ground type |
 | 323 | Camerupt | Fire/Ground | 460 | 3 | Ground type |
 | 328 | Trapinch | Ground | 290 | 1 | Ground type |
@@ -71,6 +95,8 @@
 | 369 | Relicanth | Water/Rock | 485 | 3 | Rock type |
 | 377 | Regirock | Rock | 580 | 4 | Rock type |
 | 389 | Torterra | Grass/Ground | 525 | 1 | Ground type |
+| 391 | Monferno | Fire/Fighting | 405 | 1 | Fighting type |
+| 392 | Infernape | Fire/Fighting | 534 | 2 | Fighting type |
 | 408 | Cranidos | Rock | 350 | 2 | Rock type |
 | 409 | Rampardos | Rock | 495 | 3 | Rock type |
 | 410 | Shieldon | Rock/Steel | 350 | 2 | Rock type |
@@ -81,24 +107,39 @@
 | 443 | Gible | Dragon/Ground | 300 | 1 | Ground type |
 | 444 | Gabite | Dragon/Ground | 410 | 2 | Ground type |
 | 445 | Garchomp | Dragon/Ground | 600 | 4 | Ground type |
+| 447 | Riolu | Fighting | 285 | 1 | Fighting type |
+| 448 | Lucario | Fighting/Steel | 525 | 3 | Fighting type |
 | 449 | Hippopotas | Ground | 330 | 1 | Ground type |
 | 450 | Hippowdon | Ground | 525 | 3 | Ground type |
+| 453 | Croagunk | Poison/Fighting | 300 | 1 | Fighting type |
+| 454 | Toxicroak | Poison/Fighting | 490 | 3 | Fighting type |
 | 464 | Rhyperior | Ground/Rock | 535 | 3 | Ground, Rock type |
 | 472 | Gliscor | Ground/Flying | 510 | 3 | Ground type |
 | 473 | Mamoswine | Ice/Ground | 530 | 3 | Ground type |
+| 475 | Gallade | Psychic/Fighting | 518 | 1 | Fighting type |
 | 476 | Probopass | Rock/Steel | 525 | 3 | Rock type |
+| 499 | Pignite | Fire/Fighting | 418 | 1 | Fighting type |
+| 500 | Emboar | Fire/Fighting | 528 | 2 | Fighting type |
 | 524 | Roggenrola | Rock | 280 | 1 | Rock type |
 | 525 | Boldore | Rock | 390 | 2 | Rock type |
 | 526 | Gigalith | Rock | 515 | 3 | Rock type |
 | 529 | Drilbur | Ground | 328 | 1 | Ground type |
 | 530 | Excadrill | Ground/Steel | 508 | 3 | Ground type |
+| 532 | Timburr | Fighting | 305 | 1 | Fighting type |
+| 533 | Gurdurr | Fighting | 405 | 2 | Fighting type |
+| 534 | Conkeldurr | Fighting | 505 | 3 | Fighting type |
 | 536 | Palpitoad | Water/Ground | 384 | 1 | Ground type |
 | 537 | Seismitoad | Water/Ground | 509 | 2 | Ground type |
+| 538 | Throh | Fighting | 465 | 3 | Fighting type |
+| 539 | Sawk | Fighting | 465 | 3 | Fighting type |
+| 549 | Lilligant (Hisui) | Grass/Fighting | 480 | 2 | Fighting type |
 | 551 | Sandile | Ground/Dark | 292 | 1 | Ground type |
 | 552 | Krokorok | Ground/Dark | 351 | 2 | Ground type |
 | 553 | Krookodile | Ground/Dark | 519 | 3 | Ground type |
 | 557 | Dwebble | Bug/Rock | 325 | 1 | Rock type |
 | 558 | Crustle | Bug/Rock | 485 | 3 | Rock type |
+| 559 | Scraggy | Dark/Fighting | 348 | 1 | Fighting type |
+| 560 | Scrafty | Dark/Fighting | 488 | 3 | Fighting type |
 | 562 | Yamask (Galar) | Ground/Ghost | 303 | 1 | Ground type |
 | 564 | Tirtouga | Water/Rock | 355 | 2 | Rock type |
 | 565 | Carracosta | Water/Rock | 495 | 3 | Rock type |
@@ -106,35 +147,54 @@
 | 567 | Archeops | Rock/Flying | 567 | 4 | Rock type |
 | 618 | Stunfisk | Ground/Electric | 471 | 3 | Ground type |
 | 618 | Stunfisk (Galar) | Ground/Steel | 471 | 3 | Ground type |
+| 619 | Mienfoo | Fighting | 350 | 2 | Fighting type |
+| 620 | Mienshao | Fighting | 510 | 3 | Fighting type |
 | 622 | Golett | Ground/Ghost | 303 | 1 | Ground type |
 | 623 | Golurk | Ground/Ghost | 483 | 3 | Ground type |
+| 652 | Chesnaught | Grass/Fighting | 530 | 1 | Fighting type |
 | 660 | Diggersby | Normal/Ground | 423 | 1 | Ground type |
+| 674 | Pancham | Fighting | 348 | 1 | Fighting type |
+| 675 | Pangoro | Fighting/Dark | 495 | 3 | Fighting type |
 | 688 | Binacle | Rock/Water | 306 | 1 | Rock type |
 | 689 | Barbaracle | Rock/Water | 500 | 3 | Rock type |
 | 696 | Tyrunt | Rock/Dragon | 362 | 2 | Rock type |
 | 697 | Tyrantrum | Rock/Dragon | 521 | 3 | Rock type |
 | 698 | Amaura | Rock/Ice | 362 | 2 | Rock type |
 | 699 | Aurorus | Rock/Ice | 521 | 3 | Rock type |
+| 701 | Hawlucha | Fighting/Flying | 500 | 3 | Fighting type |
 | 703 | Carbink | Rock/Fairy | 500 | 3 | Rock type |
 | 713 | Avalugg (Hisui) | Ice/Rock | 514 | 2 | Rock type |
+| 724 | Decidueye (Hisui) | Grass/Fighting | 530 | 1 | Fighting type |
+| 739 | Crabrawler | Fighting | 338 | 1 | Fighting type |
+| 740 | Crabominable | Fighting/Ice | 478 | 3 | Fighting type |
 | 744 | Rockruff | Rock | 280 | 1 | Rock type |
 | 745 | Lycanroc | Rock | 487 | 3 | Rock type |
 | 749 | Mudbray | Ground | 385 | 2 | Ground type |
 | 750 | Mudsdale | Ground | 500 | 3 | Ground type |
+| 759 | Stufful | Normal/Fighting | 340 | 1 | Fighting type |
+| 760 | Bewear | Normal/Fighting | 500 | 3 | Fighting type |
 | 769 | Sandygast | Ghost/Ground | 320 | 1 | Ground type |
 | 770 | Palossand | Ghost/Ground | 480 | 3 | Ground type |
 | 774 | Minior | Rock/Flying | 500 | 3 | Rock type |
 | 774 | Minior (Meteor) | Rock/Flying | 440 | 2 | Rock type |
+| 783 | Hakamo-o | Dragon/Fighting | 420 | 1 | Fighting type |
+| 784 | Kommo-o | Dragon/Fighting | 600 | 3 | Fighting type |
 | 834 | Drednaw | Water/Rock | 485 | 2 | Rock type |
 | 837 | Rolycoly | Rock | 240 | 1 | Rock type |
 | 838 | Carkol | Rock/Fire | 410 | 2 | Rock type |
 | 839 | Coalossal | Rock/Fire | 510 | 3 | Rock type |
 | 843 | Silicobra | Ground | 315 | 1 | Ground type |
 | 844 | Sandaconda | Ground | 510 | 3 | Ground type |
+| 852 | Clobbopus | Fighting | 310 | 1 | Fighting type |
+| 853 | Grapploct | Fighting | 480 | 3 | Fighting type |
+| 865 | Sirfetch’d | Fighting | 507 | 3 | Fighting type |
 | 867 | Runerigus | Ground/Ghost | 483 | 3 | Ground type |
+| 870 | Falinks | Fighting | 470 | 3 | Fighting type |
 | 874 | Stonjourner | Rock | 470 | 3 | Rock type |
 | 900 | Kleavor | Bug/Rock | 500 | 2 | Rock type |
 | 901 | Ursaluna | Ground/Normal | 550 | 2 | Ground type |
+| 903 | Sneasler | Fighting/Poison | 510 | 3 | Fighting type |
+| 914 | Quaquaval | Water/Fighting | 530 | 1 | Fighting type |
 | 932 | Nacli | Rock | 280 | 1 | Rock type |
 | 933 | Naclstack | Rock | 355 | 2 | Rock type |
 | 934 | Garganacl | Rock | 500 | 3 | Rock type |
@@ -143,4 +203,6 @@
 | 950 | Klawf | Rock | 450 | 3 | Rock type |
 | 969 | Glimmet | Rock/Poison | 350 | 2 | Rock type |
 | 970 | Glimmora | Rock/Poison | 525 | 3 | Rock type |
+| 973 | Flamigo | Flying/Fighting | 500 | 3 | Fighting type |
+| 979 | Annihilape | Fighting/Ghost | 535 | 3 | Fighting type |
 | 980 | Clodsire | Poison/Ground | 430 | 2 | Ground type |

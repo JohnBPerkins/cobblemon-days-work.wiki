@@ -17,7 +17,7 @@ and summary screens in game.
 | Grass | [Planting](Planting-Workers), [Gathering](Gathering-Workers) |
 | Electric | [Generating Electricity](Generating-Electricity-Workers) |
 | Ice | [Cooling](Cooling-Workers) |
-| Fighting | [Lumbering](Lumbering-Workers) |
+| Fighting | [Lumbering](Lumbering-Workers), [Mining](Mining-Workers) |
 | Poison | none |
 | Ground | [Mining](Mining-Workers) |
 | Flying | [Transporting](Transporting-Workers) |
@@ -47,7 +47,7 @@ for its species.
 | Handiwork | none | 29 | [Every Pokémon](Handiwork-Workers) |
 | Gathering | Grass | 8 | [Every Pokémon](Gathering-Workers) |
 | Lumbering | Fighting | 32 | [Every Pokémon](Lumbering-Workers) |
-| Mining | Ground, Rock | 0 | [Every Pokémon](Mining-Workers) |
+| Mining | Fighting, Ground, Rock | 0 | [Every Pokémon](Mining-Workers) |
 | Medicine Production | Psychic | 0 | [Every Pokémon](Medicine-Production-Workers) |
 | Cooling | Ice | 0 | [Every Pokémon](Cooling-Workers) |
 | Transporting | Flying | 0 | [Every Pokémon](Transporting-Workers) |
@@ -65,7 +65,7 @@ for its species.
 | Lumbering | Chop trees and replant saplings | Working |
 | Transporting | Pick up drops, deliver them to chests and troughs, restock troughs | Working |
 | Nether Work | Plant and harvest nether wart; chop crimson and warped trees (with Lumbering) | Working |
-| Mining | Mine ores | Not yet |
+| Mining | Mine amethyst, tumblestone and type gems; mine ores (not yet) | Working |
 | Handiwork | Crafting | Not yet |
 | Medicine Production | Brewing | Not yet |
 | Generating Electricity | Powering devices | Not yet |
