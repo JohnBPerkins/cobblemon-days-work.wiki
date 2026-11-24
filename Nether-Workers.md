@@ -2,7 +2,7 @@
 
 # Who can do Nether Work
 
-**From types:** Ghost. **Species with an entry of their own:** 0. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+**From types:** Ghost. **Species with an entry of their own:** 8. Levels are explained on [Suitabilities](Suitabilities#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|
@@ -13,12 +13,16 @@
 | 157 | Typhlosion (Hisui) | Fire/Ghost | 534 | 1 | Ghost type |
 | 200 | Misdreavus | Ghost | 435 | 2 | Ghost type |
 | 222 | Corsola (Galar) | Ghost | 410 | 2 | Ghost type |
+| 256 | Combusken | Fire/Fighting | 405 | 2 | species |
+| 257 | Blaziken | Fire/Fighting | 530 | 3 | species |
 | 292 | Shedinja | Bug/Ghost | 236 | 1 | Ghost type |
 | 302 | Sableye | Dark/Ghost | 380 | 2 | Ghost type |
 | 353 | Shuppet | Ghost | 295 | 1 | Ghost type |
 | 354 | Banette | Ghost | 455 | 3 | Ghost type |
 | 355 | Duskull | Ghost | 295 | 1 | Ghost type |
 | 356 | Dusclops | Ghost | 455 | 3 | Ghost type |
+| 391 | Monferno | Fire/Fighting | 405 | 2 | species |
+| 392 | Infernape | Fire/Fighting | 534 | 3 | species |
 | 425 | Drifloon | Ghost/Flying | 348 | 1 | Ghost type |
 | 426 | Drifblim | Ghost/Flying | 498 | 3 | Ghost type |
 | 429 | Mismagius | Ghost | 495 | 3 | Ghost type |
@@ -26,6 +30,8 @@
 | 477 | Dusknoir | Ghost | 525 | 3 | Ghost type |
 | 478 | Froslass | Ice/Ghost | 480 | 2 | Ghost type |
 | 479 | Rotom | Electric/Ghost | 440 | 2 | Ghost type |
+| 499 | Pignite | Fire/Fighting | 418 | 2 | species |
+| 500 | Emboar | Fire/Fighting | 528 | 3 | species |
 | 562 | Yamask | Ghost | 303 | 1 | Ghost type |
 | 562 | Yamask (Galar) | Ground/Ghost | 303 | 1 | Ghost type |
 | 563 | Cofagrigus | Ghost | 483 | 3 | Ghost type |
@@ -38,6 +44,7 @@
 | 609 | Chandelure | Ghost/Fire | 520 | 3 | Ghost type |
 | 622 | Golett | Ground/Ghost | 303 | 1 | Ghost type |
 | 623 | Golurk | Ground/Ghost | 483 | 3 | Ghost type |
+| 632 | Durant | Bug/Steel | 484 | 3 | species |
 | 679 | Honedge | Steel/Ghost | 325 | 1 | Ghost type |
 | 680 | Doublade | Steel/Ghost | 448 | 2 | Ghost type |
 | 681 | Aegislash | Steel/Ghost | 500 | 3 | Ghost type |
@@ -54,6 +61,7 @@
 | 855 | Polteageist | Ghost | 508 | 3 | Ghost type |
 | 864 | Cursola | Ghost | 510 | 3 | Ghost type |
 | 867 | Runerigus | Ground/Ghost | 483 | 3 | Ghost type |
+| 870 | Falinks | Fighting | 470 | 3 | species |
 | 885 | Dreepy | Dragon/Ghost | 270 | 1 | Ghost type |
 | 886 | Drakloak | Dragon/Ghost | 410 | 2 | Ghost type |
 | 887 | Dragapult | Dragon/Ghost | 600 | 4 | Ghost type |

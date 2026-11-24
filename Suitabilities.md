@@ -61,7 +61,7 @@ for its species.
 | Medicine Production | Psychic | 0 | [Every Pokémon](Medicine-Production-Workers) |
 | Cooling | Ice | 0 | [Every Pokémon](Cooling-Workers) |
 | Transporting | Flying | 0 | [Every Pokémon](Transporting-Workers) |
-| Nether Work | Ghost | 0 | [Every Pokémon](Nether-Workers) |
+| Nether Work | Ghost | 8 | [Every Pokémon](Nether-Workers) |
 | Farming | Normal | 12 | [Every Pokémon](Farming-Workers) |
 
 ## What each work skill does today
@@ -74,7 +74,7 @@ for its species.
 | Gathering | Harvest ripe crops and berries | Working |
 | Lumbering | Chop trees and replant saplings | Working |
 | Transporting | Pick up drops, deliver them to chests and troughs, restock troughs | Working |
-| Nether Work | Plant and harvest nether wart; chop crimson and warped trees (with Lumbering) | Working |
+| Nether Work | Plant and harvest nether wart, cut weeping and twisting vines; chop crimson and warped trees (with Lumbering) | Working |
 | Mining | Mine boulders, amethyst, tumblestone and type gems | Working |
 | Unearthing | Raise boulders for miners | Working |
 | Handiwork | Crafting | Not yet |
