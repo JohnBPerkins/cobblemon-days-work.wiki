@@ -2,7 +2,7 @@
 
 # Who can do Gathering
 
-**From types:** Grass. **Species with an entry of their own:** 8. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+**From types:** Grass. **Species with an entry of their own:** 11. Levels are explained on [Suitabilities](Suitabilities#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|
@@ -21,7 +21,6 @@
 | 101 | Electrode (Hisui) | Electric/Grass | 490 | 3 | Grass type |
 | 102 | Exeggcute | Grass/Psychic | 325 | 1 | Grass type |
 | 103 | Exeggutor | Grass/Psychic | 530 | 3 | species |
-| 103 | Exeggutor (Alola) | Grass/Dragon | 530 | 3 | species |
 | 114 | Tangela | Grass | 435 | 2 | Grass type |
 | 152 | Chikorita | Grass | 318 | 1 | Grass type |
 | 153 | Bayleef | Grass | 405 | 2 | Grass type |
@@ -107,6 +106,8 @@
 | 810 | Grookey | Grass | 310 | 1 | Grass type |
 | 811 | Thwackey | Grass | 420 | 2 | Grass type |
 | 812 | Rillaboom | Grass | 530 | 3 | Grass type |
+| 819 | Skwovet | Normal | 275 | 1 | species |
+| 820 | Greedent | Normal | 460 | 3 | species |
 | 829 | Gossifleur | Grass | 250 | 1 | Grass type |
 | 830 | Eldegoss | Grass | 460 | 3 | Grass type |
 | 840 | Applin | Grass/Dragon | 260 | 1 | Grass type |
@@ -130,3 +131,5 @@
 | 1012 | Poltchageist | Grass/Ghost | 308 | 1 | Grass type |
 | 1013 | Sinistcha | Grass/Ghost | 508 | 3 | Grass type |
 | 1019 | Hydrapple | Grass/Dragon | 540 | 3 | Grass type |
+
+Also given it, once Cobblemon adds them: Calyrex.

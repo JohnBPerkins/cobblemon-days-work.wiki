@@ -2,7 +2,7 @@
 
 # Who can do Transporting
 
-**From types:** Flying. **Species with an entry of their own:** 0. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+**From types:** Flying. **Species with an entry of their own:** 23. Levels are explained on [Suitabilities](Suitabilities#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|
@@ -15,11 +15,16 @@
 | 22 | Fearow | Normal/Flying | 442 | 2 | Flying type |
 | 41 | Zubat | Poison/Flying | 245 | 1 | Flying type |
 | 42 | Golbat | Poison/Flying | 455 | 3 | Flying type |
+| 66 | Machop | Fighting | 305 | 1 | species |
+| 67 | Machoke | Fighting | 405 | 2 | species |
+| 68 | Machamp | Fighting | 505 | 3 | species |
 | 83 | Farfetch’d | Normal/Flying | 377 | 2 | Flying type |
 | 84 | Doduo | Normal/Flying | 310 | 1 | Flying type |
 | 85 | Dodrio | Normal/Flying | 470 | 3 | Flying type |
+| 115 | Kangaskhan | Normal | 490 | 3 | species |
 | 123 | Scyther | Bug/Flying | 500 | 3 | Flying type |
 | 130 | Gyarados | Water/Flying | 540 | 2 | Flying type |
+| 131 | Lapras | Water/Ice | 535 | 3 | species |
 | 142 | Aerodactyl | Rock/Flying | 515 | 3 | Flying type |
 | 144 | Articuno | Ice/Flying | 580 | 4 | Flying type |
 | 144 | Articuno (Galar) | Psychic/Flying | 580 | 4 | Flying type |
@@ -47,6 +52,7 @@
 | 227 | Skarmory | Steel/Flying | 465 | 3 | Flying type |
 | 249 | Lugia | Psychic/Flying | 680 | 5 | Flying type |
 | 250 | Ho-Oh | Fire/Flying | 680 | 5 | Flying type |
+| 260 | Swampert | Water/Ground | 535 | 3 | species |
 | 267 | Beautifly | Bug/Flying | 395 | 1 | Flying type |
 | 276 | Taillow | Normal/Flying | 270 | 1 | Flying type |
 | 277 | Swellow | Normal/Flying | 455 | 3 | Flying type |
@@ -58,6 +64,8 @@
 | 334 | Altaria | Dragon/Flying | 490 | 3 | Flying type |
 | 357 | Tropius | Grass/Flying | 460 | 3 | Flying type |
 | 373 | Salamence | Dragon/Flying | 600 | 2 | Flying type |
+| 380 | Latias | Dragon/Psychic | 600 | 4 | species |
+| 381 | Latios | Dragon/Psychic | 600 | 4 | species |
 | 384 | Rayquaza | Dragon/Flying | 680 | 5 | Flying type |
 | 396 | Starly | Normal/Flying | 245 | 1 | Flying type |
 | 397 | Staravia | Normal/Flying | 340 | 1 | Flying type |
@@ -74,11 +82,15 @@
 | 469 | Yanmega | Bug/Flying | 515 | 3 | Flying type |
 | 472 | Gliscor | Ground/Flying | 510 | 3 | Flying type |
 | 479 | Rotom (Fan) | Electric/Flying | 520 | 3 | Flying type |
+| 486 | Regigigas | Normal | 670 | 5 | species |
 | 519 | Pidove | Normal/Flying | 264 | 1 | Flying type |
 | 520 | Tranquill | Normal/Flying | 358 | 2 | Flying type |
 | 521 | Unfezant | Normal/Flying | 488 | 3 | Flying type |
 | 527 | Woobat | Psychic/Flying | 323 | 1 | Flying type |
 | 528 | Swoobat | Psychic/Flying | 425 | 2 | Flying type |
+| 532 | Timburr | Fighting | 305 | 1 | species |
+| 533 | Gurdurr | Fighting | 405 | 2 | species |
+| 534 | Conkeldurr | Fighting | 505 | 3 | species |
 | 561 | Sigilyph | Psychic/Flying | 490 | 3 | Flying type |
 | 566 | Archen | Rock/Flying | 401 | 2 | Flying type |
 | 567 | Archeops | Rock/Flying | 567 | 4 | Flying type |
@@ -92,7 +104,9 @@
 | 662 | Fletchinder | Fire/Flying | 382 | 2 | Flying type |
 | 663 | Talonflame | Fire/Flying | 499 | 3 | Flying type |
 | 666 | Vivillon | Bug/Flying | 411 | 1 | Flying type |
+| 673 | Gogoat | Grass | 531 | 3 | species |
 | 701 | Hawlucha | Fighting/Flying | 500 | 3 | Flying type |
+| 707 | Klefki | Steel/Fairy | 470 | 3 | species |
 | 714 | Noibat | Flying/Dragon | 245 | 1 | Flying type |
 | 715 | Noivern | Flying/Dragon | 535 | 3 | Flying type |
 | 722 | Rowlet | Grass/Flying | 320 | 1 | Flying type |
@@ -100,13 +114,21 @@
 | 731 | Pikipek | Normal/Flying | 265 | 1 | Flying type |
 | 732 | Trumbeak | Normal/Flying | 355 | 2 | Flying type |
 | 733 | Toucannon | Normal/Flying | 485 | 3 | Flying type |
+| 749 | Mudbray | Ground | 385 | 2 | species |
+| 750 | Mudsdale | Ground | 500 | 3 | species |
+| 760 | Bewear | Normal/Fighting | 500 | 3 | species |
 | 774 | Minior | Rock/Flying | 500 | 3 | Flying type |
 | 774 | Minior (Meteor) | Rock/Flying | 440 | 2 | Flying type |
 | 821 | Rookidee | Flying | 245 | 1 | Flying type |
 | 822 | Corvisquire | Flying | 365 | 2 | Flying type |
 | 823 | Corviknight | Flying/Steel | 495 | 3 | Flying type |
 | 845 | Cramorant | Flying/Water | 475 | 3 | Flying type |
+| 878 | Cufant | Steel | 330 | 1 | species |
+| 879 | Copperajah | Steel | 500 | 3 | species |
 | 931 | Squawkabilly | Normal/Flying | 417 | 2 | Flying type |
 | 940 | Wattrel | Electric/Flying | 280 | 1 | Flying type |
 | 941 | Kilowattrel | Electric/Flying | 490 | 3 | Flying type |
+| 967 | Cyclizar | Dragon/Normal | 501 | 3 | species |
 | 973 | Flamigo | Flying/Fighting | 500 | 3 | Flying type |
+
+Also given it, once Cobblemon adds them: Hoopa, Koraidon, Miraidon.

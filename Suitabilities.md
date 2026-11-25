@@ -20,7 +20,7 @@ search and the filter at the bottom of the list: pick "Owned" there to see only 
 
 | Type | Work skills |
 |---|---|
-| Normal | [Farming](Farming-Workers) |
+| Normal | none |
 | Fire | [Kindling](Kindling-Workers) |
 | Water | [Watering](Watering-Workers) |
 | Grass | [Planting](Planting-Workers), [Gathering](Gathering-Workers) |
@@ -30,7 +30,7 @@ search and the filter at the bottom of the list: pick "Owned" there to see only 
 | Poison | none |
 | Ground | [Mining](Mining-Workers) |
 | Flying | [Transporting](Transporting-Workers) |
-| Psychic | [Medicine Production](Medicine-Production-Workers) |
+| Psychic | none |
 | Bug | none |
 | Rock | [Unearthing](Unearthing-Workers) |
 | Ghost | [Nether Work](Nether-Workers) |
@@ -51,18 +51,19 @@ for its species.
 |---|---|---|---|
 | Kindling | Fire | 0 | [Every Pokémon](Kindling-Workers) |
 | Watering | Water | 0 | [Every Pokémon](Watering-Workers) |
-| Planting | Grass | 0 | [Every Pokémon](Planting-Workers) |
-| Generating Electricity | Electric | 0 | [Every Pokémon](Generating-Electricity-Workers) |
-| Handiwork | none | 29 | [Every Pokémon](Handiwork-Workers) |
-| Gathering | Grass | 8 | [Every Pokémon](Gathering-Workers) |
-| Lumbering | Fighting | 32 | [Every Pokémon](Lumbering-Workers) |
-| Mining | Fighting, Ground | 0 | [Every Pokémon](Mining-Workers) |
+| Planting | Grass | 5 | [Every Pokémon](Planting-Workers) |
+| Generating Electricity | Electric | 4 | [Every Pokémon](Generating-Electricity-Workers) |
+| Handiwork | none | 42 | [Every Pokémon](Handiwork-Workers) |
+| Gathering | Grass | 11 | [Every Pokémon](Gathering-Workers) |
+| Lumbering | Fighting | 50 | [Every Pokémon](Lumbering-Workers) |
+| Mining | Fighting, Ground | 20 | [Every Pokémon](Mining-Workers) |
 | Unearthing | Rock | 1 | [Every Pokémon](Unearthing-Workers) |
-| Medicine Production | Psychic | 0 | [Every Pokémon](Medicine-Production-Workers) |
+| Medicine Production | none | 60 | [Every Pokémon](Medicine-Production-Workers) |
+| Healing | none | 52 | [Every Pokémon](Healing-Workers) |
 | Cooling | Ice | 0 | [Every Pokémon](Cooling-Workers) |
-| Transporting | Flying | 0 | [Every Pokémon](Transporting-Workers) |
-| Nether Work | Ghost | 8 | [Every Pokémon](Nether-Workers) |
-| Farming | Normal | 12 | [Every Pokémon](Farming-Workers) |
+| Transporting | Flying | 23 | [Every Pokémon](Transporting-Workers) |
+| Nether Work | Ghost | 11 | [Every Pokémon](Nether-Workers) |
+| Farming | none | 84 | [Every Pokémon](Farming-Workers) |
 
 ## What each work skill does today
 
@@ -78,7 +79,8 @@ for its species.
 | Mining | Mine boulders, amethyst, tumblestone and type gems | Working |
 | Unearthing | Raise boulders for miners | Working |
 | Handiwork | Crafting | Not yet |
-| Medicine Production | Planned | Not yet |
+| Medicine Production | Brewing potions and medicine | Not yet |
+| Healing | Healing players | Not yet |
 | Generating Electricity | Powering devices | Not yet |
 | Cooling | Cooling containers | Not yet |
 | Farming | Producing ranch items | Not yet |

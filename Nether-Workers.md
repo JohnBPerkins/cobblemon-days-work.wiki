@@ -2,7 +2,7 @@
 
 # Who can do Nether Work
 
-**From types:** Ghost. **Species with an entry of their own:** 8. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+**From types:** Ghost. **Species with an entry of their own:** 11. Levels are explained on [Suitabilities](Suitabilities#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|
@@ -13,6 +13,8 @@
 | 157 | Typhlosion (Hisui) | Fire/Ghost | 534 | 1 | Ghost type |
 | 200 | Misdreavus | Ghost | 435 | 2 | Ghost type |
 | 222 | Corsola (Galar) | Ghost | 410 | 2 | Ghost type |
+| 228 | Houndour | Dark/Fire | 330 | 1 | species |
+| 229 | Houndoom | Dark/Fire | 500 | 3 | species |
 | 256 | Combusken | Fire/Fighting | 405 | 2 | species |
 | 257 | Blaziken | Fire/Fighting | 530 | 3 | species |
 | 292 | Shedinja | Bug/Ghost | 236 | 1 | Ghost type |
@@ -77,3 +79,5 @@
 | 1000 | Gholdengo | Steel/Ghost | 550 | 4 | Ghost type |
 | 1012 | Poltchageist | Grass/Ghost | 308 | 1 | Ghost type |
 | 1013 | Sinistcha | Grass/Ghost | 508 | 3 | Ghost type |
+
+Also given it, once Cobblemon adds them: Heatran.

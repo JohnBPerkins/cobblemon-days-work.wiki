@@ -2,7 +2,7 @@
 
 # Who can do Lumbering
 
-**From types:** Fighting. **Species with an entry of their own:** 32. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+**From types:** Fighting. **Species with an entry of their own:** 50. Levels are explained on [Suitabilities](Suitabilities#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|
@@ -18,14 +18,13 @@
 | 107 | Hitmonchan | Fighting | 455 | 3 | Fighting type |
 | 123 | Scyther | Bug/Flying | 500 | 3 | species |
 | 127 | Pinsir | Bug | 500 | 3 | species |
-| 128 | Tauros (Paldea-Aqua) | Fighting/Water | 490 | 3 | Fighting type |
-| 128 | Tauros (Paldea-Blaze) | Fighting/Fire | 490 | 3 | Fighting type |
-| 128 | Tauros (Paldea-Combat) | Fighting | 490 | 3 | Fighting type |
 | 141 | Kabutops | Rock/Water | 495 | 3 | species |
 | 145 | Zapdos (Galar) | Fighting/Flying | 580 | 4 | Fighting type |
 | 212 | Scizor | Bug/Steel | 500 | 3 | species |
 | 214 | Heracross | Bug/Fighting | 500 | 3 | species |
-| 215 | Sneasel (Hisui) | Fighting/Poison | 430 | 2 | Fighting type |
+| 215 | Sneasel | Dark/Ice | 430 | 2 | species |
+| 215 | Sneasel (Hisui) | Fighting/Poison | 430 | 2 | species |
+| 217 | Ursaring | Normal | 500 | 3 | species |
 | 227 | Skarmory | Steel/Flying | 465 | 3 | species |
 | 236 | Tyrogue | Fighting | 210 | 1 | Fighting type |
 | 237 | Hitmontop | Fighting | 455 | 3 | Fighting type |
@@ -39,6 +38,9 @@
 | 297 | Hariyama | Fighting | 474 | 3 | Fighting type |
 | 307 | Meditite | Fighting/Psychic | 280 | 1 | Fighting type |
 | 308 | Medicham | Fighting/Psychic | 410 | 2 | Fighting type |
+| 335 | Zangoose | Normal | 458 | 3 | species |
+| 336 | Seviper | Poison | 458 | 3 | species |
+| 359 | Absol | Dark | 465 | 3 | species |
 | 391 | Monferno | Fire/Fighting | 405 | 1 | Fighting type |
 | 392 | Infernape | Fire/Fighting | 534 | 2 | Fighting type |
 | 399 | Bidoof | Normal | 250 | 1 | species |
@@ -47,9 +49,13 @@
 | 448 | Lucario | Fighting/Steel | 525 | 3 | Fighting type |
 | 453 | Croagunk | Poison/Fighting | 300 | 1 | Fighting type |
 | 454 | Toxicroak | Poison/Fighting | 490 | 3 | Fighting type |
+| 461 | Weavile | Dark/Ice | 510 | 3 | species |
 | 475 | Gallade | Psychic/Fighting | 518 | 1 | Fighting type |
 | 499 | Pignite | Fire/Fighting | 418 | 1 | Fighting type |
 | 500 | Emboar | Fire/Fighting | 528 | 2 | Fighting type |
+| 501 | Oshawott | Water | 308 | 1 | species |
+| 502 | Dewott | Water | 413 | 2 | species |
+| 503 | Samurott | Water | 528 | 3 | species |
 | 532 | Timburr | Fighting | 305 | 1 | Fighting type |
 | 533 | Gurdurr | Fighting | 405 | 2 | Fighting type |
 | 534 | Conkeldurr | Fighting | 505 | 3 | Fighting type |
@@ -69,21 +75,24 @@
 | 625 | Bisharp | Dark/Steel | 490 | 3 | species |
 | 632 | Durant | Bug/Steel | 484 | 3 | species |
 | 652 | Chesnaught | Grass/Fighting | 530 | 1 | Fighting type |
+| 658 | Greninja | Water/Dark | 530 | 3 | species |
 | 674 | Pancham | Fighting | 348 | 1 | Fighting type |
 | 675 | Pangoro | Fighting/Dark | 495 | 3 | Fighting type |
 | 679 | Honedge | Steel/Ghost | 325 | 1 | species |
 | 680 | Doublade | Steel/Ghost | 448 | 2 | species |
 | 681 | Aegislash | Steel/Ghost | 500 | 3 | species |
 | 701 | Hawlucha | Fighting/Flying | 500 | 3 | Fighting type |
-| 708 | Phantump | Ghost/Grass | 309 | 1 | species |
-| 709 | Trevenant | Ghost/Grass | 474 | 3 | species |
 | 724 | Decidueye (Hisui) | Grass/Fighting | 530 | 1 | Fighting type |
+| 731 | Pikipek | Normal/Flying | 265 | 1 | species |
+| 732 | Trumbeak | Normal/Flying | 355 | 2 | species |
+| 733 | Toucannon | Normal/Flying | 485 | 3 | species |
 | 739 | Crabrawler | Fighting | 338 | 1 | Fighting type |
 | 740 | Crabominable | Fighting/Ice | 478 | 3 | Fighting type |
 | 753 | Fomantis | Grass | 250 | 1 | species |
 | 754 | Lurantis | Grass | 480 | 3 | species |
 | 759 | Stufful | Normal/Fighting | 340 | 1 | Fighting type |
 | 760 | Bewear | Normal/Fighting | 500 | 3 | Fighting type |
+| 768 | Golisopod | Bug/Water | 530 | 3 | species |
 | 783 | Hakamo-o | Dragon/Fighting | 420 | 1 | Fighting type |
 | 784 | Kommo-o | Dragon/Fighting | 600 | 3 | Fighting type |
 | 852 | Clobbopus | Fighting | 310 | 1 | Fighting type |
@@ -91,12 +100,11 @@
 | 865 | Sirfetch’d | Fighting | 507 | 3 | Fighting type |
 | 870 | Falinks | Fighting | 470 | 3 | Fighting type |
 | 900 | Kleavor | Bug/Rock | 500 | 3 | species |
+| 901 | Ursaluna | Ground/Normal | 550 | 4 | species |
 | 903 | Sneasler | Fighting/Poison | 510 | 3 | Fighting type |
-| 914 | Quaquaval | Water/Fighting | 530 | 1 | Fighting type |
 | 937 | Ceruledge | Fire/Ghost | 525 | 3 | species |
-| 973 | Flamigo | Flying/Fighting | 500 | 3 | Fighting type |
 | 979 | Annihilape | Fighting/Ghost | 535 | 3 | Fighting type |
 | 983 | Kingambit | Dark/Steel | 550 | 4 | species |
 | 1010 | Iron Leaves | Grass/Psychic | 590 | 4 | species |
 
-Also given it, once Cobblemon adds them: Kartana.
+Also given it, once Cobblemon adds them: Kartana, Tapubulu, Zacian.

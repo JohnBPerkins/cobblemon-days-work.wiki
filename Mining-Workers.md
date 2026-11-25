@@ -2,7 +2,7 @@
 
 # Who can do Mining
 
-**From types:** Fighting, Ground. **Species with an entry of their own:** 0. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+**From types:** Fighting, Ground. **Species with an entry of their own:** 20. Levels are explained on [Suitabilities](Suitabilities#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|
@@ -36,6 +36,7 @@
 | 194 | Wooper | Water/Ground | 210 | 1 | Ground type |
 | 194 | Wooper (Paldea) | Poison/Ground | 210 | 1 | Ground type |
 | 195 | Quagsire | Water/Ground | 430 | 2 | Ground type |
+| 206 | Dunsparce | Normal | 415 | 2 | species |
 | 207 | Gligar | Ground/Flying | 430 | 2 | Ground type |
 | 208 | Steelix | Steel/Ground | 510 | 3 | Ground type |
 | 214 | Heracross | Bug/Fighting | 500 | 3 | Fighting type |
@@ -48,6 +49,7 @@
 | 237 | Hitmontop | Fighting | 455 | 3 | Fighting type |
 | 246 | Larvitar | Rock/Ground | 300 | 1 | Ground type |
 | 247 | Pupitar | Rock/Ground | 410 | 2 | Ground type |
+| 248 | Tyranitar | Rock/Dark | 600 | 4 | species |
 | 256 | Combusken | Fire/Fighting | 405 | 1 | Fighting type |
 | 257 | Blaziken | Fire/Fighting | 530 | 2 | Fighting type |
 | 259 | Marshtomp | Water/Ground | 405 | 1 | Ground type |
@@ -56,6 +58,10 @@
 | 290 | Nincada | Bug/Ground | 266 | 1 | Ground type |
 | 296 | Makuhita | Fighting | 237 | 1 | Fighting type |
 | 297 | Hariyama | Fighting | 474 | 3 | Fighting type |
+| 302 | Sableye | Dark/Ghost | 380 | 2 | species |
+| 304 | Aron | Steel/Rock | 330 | 1 | species |
+| 305 | Lairon | Steel/Rock | 430 | 2 | species |
+| 306 | Aggron | Steel/Rock | 530 | 3 | species |
 | 307 | Meditite | Fighting/Psychic | 280 | 1 | Fighting type |
 | 308 | Medicham | Fighting/Psychic | 410 | 2 | Fighting type |
 | 322 | Numel | Fire/Ground | 305 | 1 | Ground type |
@@ -100,16 +106,17 @@
 | 551 | Sandile | Ground/Dark | 292 | 1 | Ground type |
 | 552 | Krokorok | Ground/Dark | 351 | 2 | Ground type |
 | 553 | Krookodile | Ground/Dark | 519 | 3 | Ground type |
+| 557 | Dwebble | Bug/Rock | 325 | 1 | species |
+| 558 | Crustle | Bug/Rock | 485 | 3 | species |
 | 559 | Scraggy | Dark/Fighting | 348 | 1 | Fighting type |
 | 560 | Scrafty | Dark/Fighting | 488 | 3 | Fighting type |
 | 562 | Yamask (Galar) | Ground/Ghost | 303 | 1 | Ground type |
-| 618 | Stunfisk | Ground/Electric | 471 | 3 | Ground type |
-| 618 | Stunfisk (Galar) | Ground/Steel | 471 | 3 | Ground type |
 | 619 | Mienfoo | Fighting | 350 | 2 | Fighting type |
 | 620 | Mienshao | Fighting | 510 | 3 | Fighting type |
 | 622 | Golett | Ground/Ghost | 303 | 1 | Ground type |
 | 623 | Golurk | Ground/Ghost | 483 | 3 | Ground type |
 | 652 | Chesnaught | Grass/Fighting | 530 | 1 | Fighting type |
+| 659 | Bunnelby | Normal | 237 | 1 | species |
 | 660 | Diggersby | Normal/Ground | 423 | 1 | Ground type |
 | 674 | Pancham | Fighting | 348 | 1 | Fighting type |
 | 675 | Pangoro | Fighting/Dark | 495 | 3 | Fighting type |
@@ -132,11 +139,18 @@
 | 865 | Sirfetch’d | Fighting | 507 | 3 | Fighting type |
 | 867 | Runerigus | Ground/Ghost | 483 | 3 | Ground type |
 | 870 | Falinks | Fighting | 470 | 3 | Fighting type |
+| 878 | Cufant | Steel | 330 | 1 | species |
+| 879 | Copperajah | Steel | 500 | 3 | species |
 | 901 | Ursaluna | Ground/Normal | 550 | 2 | Ground type |
 | 903 | Sneasler | Fighting/Poison | 510 | 3 | Fighting type |
-| 914 | Quaquaval | Water/Fighting | 530 | 1 | Fighting type |
 | 948 | Toedscool | Ground/Grass | 335 | 1 | Ground type |
 | 949 | Toedscruel | Ground/Grass | 515 | 3 | Ground type |
-| 973 | Flamigo | Flying/Fighting | 500 | 3 | Fighting type |
+| 957 | Tinkatink | Fairy/Steel | 297 | 1 | species |
+| 958 | Tinkatuff | Fairy/Steel | 380 | 2 | species |
+| 959 | Tinkaton | Fairy/Steel | 506 | 3 | species |
+| 968 | Orthworm | Steel | 480 | 3 | species |
 | 979 | Annihilape | Fighting/Ghost | 535 | 3 | Fighting type |
 | 980 | Clodsire | Poison/Ground | 430 | 2 | Ground type |
+| 982 | Dudunsparce | Normal | 520 | 3 | species |
+
+Also given it, once Cobblemon adds them: Guzzlord.

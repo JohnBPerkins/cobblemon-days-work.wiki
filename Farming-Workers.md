@@ -2,140 +2,91 @@
 
 # Who can do Farming
 
-**From types:** Normal. **Species with an entry of their own:** 12. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+**From types:** none. **Species with an entry of their own:** 84. Levels are explained on [Suitabilities](Suitabilities#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|
-| 16 | Pidgey | Normal/Flying | 251 | 1 | Normal type |
-| 17 | Pidgeotto | Normal/Flying | 349 | 1 | Normal type |
-| 18 | Pidgeot | Normal/Flying | 479 | 3 | Normal type |
-| 19 | Rattata | Normal | 253 | 1 | Normal type |
-| 20 | Raticate | Normal | 413 | 2 | Normal type |
-| 21 | Spearow | Normal/Flying | 262 | 1 | Normal type |
-| 22 | Fearow | Normal/Flying | 442 | 2 | Normal type |
-| 39 | Jigglypuff | Normal/Fairy | 270 | 1 | Normal type |
-| 40 | Wigglytuff | Normal/Fairy | 435 | 2 | Normal type |
-| 52 | Meowth | Normal | 290 | 1 | Normal type |
-| 53 | Persian | Normal | 440 | 2 | Normal type |
-| 83 | Farfetch’d | Normal/Flying | 377 | 2 | Normal type |
-| 84 | Doduo | Normal/Flying | 310 | 1 | Normal type |
-| 85 | Dodrio | Normal/Flying | 470 | 3 | Normal type |
-| 108 | Lickitung | Normal | 385 | 2 | Normal type |
+| 10 | Caterpie | Bug | 195 | 1 | species |
+| 16 | Pidgey | Normal/Flying | 251 | 1 | species |
+| 17 | Pidgeotto | Normal/Flying | 349 | 1 | species |
+| 18 | Pidgeot | Normal/Flying | 479 | 3 | species |
+| 21 | Spearow | Normal/Flying | 262 | 1 | species |
+| 22 | Fearow | Normal/Flying | 442 | 2 | species |
+| 52 | Meowth | Normal | 290 | 1 | species |
+| 53 | Persian | Normal | 440 | 2 | form |
+| 83 | Farfetch’d | Normal/Flying | 377 | 2 | form |
+| 84 | Doduo | Normal/Flying | 310 | 1 | species |
+| 85 | Dodrio | Normal/Flying | 470 | 3 | species |
 | 113 | Chansey | Normal | 450 | 3 | species |
-| 115 | Kangaskhan | Normal | 490 | 3 | Normal type |
-| 128 | Tauros | Normal | 490 | 3 | Normal type |
-| 132 | Ditto | Normal | 288 | 1 | Normal type |
-| 133 | Eevee | Normal | 325 | 1 | Normal type |
-| 137 | Porygon | Normal | 395 | 2 | Normal type |
-| 143 | Snorlax | Normal | 540 | 3 | Normal type |
-| 161 | Sentret | Normal | 215 | 1 | Normal type |
-| 162 | Furret | Normal | 415 | 2 | Normal type |
-| 163 | Hoothoot | Normal/Flying | 262 | 1 | Normal type |
-| 164 | Noctowl | Normal/Flying | 452 | 3 | Normal type |
-| 174 | Igglybuff | Normal/Fairy | 210 | 1 | Normal type |
+| 163 | Hoothoot | Normal/Flying | 262 | 1 | species |
+| 164 | Noctowl | Normal/Flying | 452 | 3 | species |
+| 167 | Spinarak | Bug/Poison | 250 | 1 | species |
+| 168 | Ariados | Bug/Poison | 400 | 2 | species |
 | 179 | Mareep | Electric | 280 | 1 | species |
 | 180 | Flaaffy | Electric | 365 | 2 | species |
 | 181 | Ampharos | Electric | 510 | 3 | species |
-| 190 | Aipom | Normal | 360 | 2 | Normal type |
-| 203 | Girafarig | Normal/Psychic | 455 | 3 | Normal type |
-| 206 | Dunsparce | Normal | 415 | 2 | Normal type |
 | 213 | Shuckle | Bug/Rock | 505 | 3 | species |
-| 216 | Teddiursa | Normal | 330 | 1 | Normal type |
-| 217 | Ursaring | Normal | 500 | 3 | Normal type |
-| 233 | Porygon2 | Normal | 515 | 3 | Normal type |
-| 234 | Stantler | Normal | 465 | 3 | Normal type |
-| 235 | Smeargle | Normal | 250 | 1 | Normal type |
+| 216 | Teddiursa | Normal | 330 | 1 | species |
+| 217 | Ursaring | Normal | 500 | 3 | species |
+| 235 | Smeargle | Normal | 250 | 1 | species |
 | 241 | Miltank | Normal | 490 | 3 | species |
 | 242 | Blissey | Normal | 540 | 3 | species |
-| 263 | Zigzagoon | Normal | 240 | 1 | Normal type |
-| 264 | Linoone | Normal | 420 | 2 | Normal type |
-| 276 | Taillow | Normal/Flying | 270 | 1 | Normal type |
-| 277 | Swellow | Normal/Flying | 455 | 3 | Normal type |
-| 287 | Slakoth | Normal | 280 | 1 | Normal type |
-| 288 | Vigoroth | Normal | 440 | 2 | Normal type |
-| 289 | Slaking | Normal | 670 | 5 | Normal type |
-| 293 | Whismur | Normal | 240 | 1 | Normal type |
-| 294 | Loudred | Normal | 360 | 2 | Normal type |
-| 295 | Exploud | Normal | 490 | 3 | Normal type |
-| 298 | Azurill | Normal/Fairy | 190 | 1 | Normal type |
-| 300 | Skitty | Normal | 260 | 1 | Normal type |
-| 301 | Delcatty | Normal | 400 | 2 | Normal type |
-| 327 | Spinda | Normal | 360 | 2 | Normal type |
-| 333 | Swablu | Normal/Flying | 310 | 1 | Normal type |
-| 335 | Zangoose | Normal | 458 | 3 | Normal type |
-| 352 | Kecleon | Normal | 440 | 2 | Normal type |
+| 263 | Zigzagoon | Normal | 240 | 1 | species |
+| 264 | Linoone | Normal | 420 | 2 | species |
+| 276 | Taillow | Normal/Flying | 270 | 1 | species |
+| 277 | Swellow | Normal/Flying | 455 | 3 | species |
+| 333 | Swablu | Normal/Flying | 310 | 1 | species |
+| 334 | Altaria | Dragon/Flying | 490 | 3 | species |
 | 357 | Tropius | Grass/Flying | 460 | 3 | species |
-| 396 | Starly | Normal/Flying | 245 | 1 | Normal type |
-| 397 | Staravia | Normal/Flying | 340 | 1 | Normal type |
-| 398 | Staraptor | Normal/Flying | 485 | 3 | Normal type |
-| 399 | Bidoof | Normal | 250 | 1 | Normal type |
-| 400 | Bibarel | Normal/Water | 410 | 2 | Normal type |
+| 366 | Clamperl | Water | 345 | 1 | species |
+| 396 | Starly | Normal/Flying | 245 | 1 | species |
+| 397 | Staravia | Normal/Flying | 340 | 1 | species |
+| 398 | Staraptor | Normal/Flying | 485 | 3 | species |
 | 415 | Combee | Bug/Flying | 244 | 1 | species |
 | 416 | Vespiquen | Bug/Flying | 474 | 3 | species |
-| 424 | Ambipom | Normal | 482 | 3 | Normal type |
-| 427 | Buneary | Normal | 350 | 2 | Normal type |
-| 428 | Lopunny | Normal | 480 | 3 | Normal type |
-| 431 | Glameow | Normal | 310 | 1 | Normal type |
-| 432 | Purugly | Normal | 452 | 3 | Normal type |
-| 440 | Happiny | Normal | 220 | 1 | Normal type |
-| 441 | Chatot | Normal/Flying | 411 | 2 | Normal type |
-| 446 | Munchlax | Normal | 390 | 2 | Normal type |
-| 463 | Lickilicky | Normal | 515 | 3 | Normal type |
-| 474 | Porygon-Z | Normal | 535 | 3 | Normal type |
-| 486 | Regigigas | Normal | 670 | 5 | Normal type |
-| 504 | Patrat | Normal | 255 | 1 | Normal type |
-| 505 | Watchog | Normal | 420 | 2 | Normal type |
-| 506 | Lillipup | Normal | 275 | 1 | Normal type |
-| 507 | Herdier | Normal | 370 | 2 | Normal type |
-| 508 | Stoutland | Normal | 500 | 3 | Normal type |
-| 519 | Pidove | Normal/Flying | 264 | 1 | Normal type |
-| 520 | Tranquill | Normal/Flying | 358 | 2 | Normal type |
-| 521 | Unfezant | Normal/Flying | 488 | 3 | Normal type |
-| 531 | Audino | Normal | 445 | 2 | Normal type |
-| 570 | Zorua (Hisui) | Normal/Ghost | 330 | 1 | Normal type |
-| 571 | Zoroark (Hisui) | Normal/Ghost | 510 | 3 | Normal type |
-| 572 | Minccino | Normal | 300 | 1 | Normal type |
-| 573 | Cinccino | Normal | 470 | 3 | Normal type |
-| 585 | Deerling | Normal/Grass | 335 | 1 | Normal type |
-| 586 | Sawsbuck | Normal/Grass | 475 | 3 | Normal type |
-| 626 | Bouffalant | Normal | 490 | 3 | Normal type |
-| 627 | Rufflet | Normal/Flying | 350 | 2 | Normal type |
-| 628 | Braviary | Normal/Flying | 510 | 3 | Normal type |
-| 659 | Bunnelby | Normal | 237 | 1 | Normal type |
-| 660 | Diggersby | Normal/Ground | 423 | 2 | Normal type |
-| 661 | Fletchling | Normal/Flying | 278 | 1 | Normal type |
-| 667 | Litleo | Fire/Normal | 369 | 2 | Normal type |
-| 668 | Pyroar | Fire/Normal | 507 | 3 | Normal type |
-| 676 | Furfrou | Normal | 472 | 3 | Normal type |
-| 694 | Helioptile | Electric/Normal | 289 | 1 | Normal type |
-| 695 | Heliolisk | Electric/Normal | 481 | 3 | Normal type |
-| 731 | Pikipek | Normal/Flying | 265 | 1 | Normal type |
-| 732 | Trumbeak | Normal/Flying | 355 | 2 | Normal type |
-| 733 | Toucannon | Normal/Flying | 485 | 3 | Normal type |
-| 734 | Yungoos | Normal | 253 | 1 | Normal type |
-| 735 | Gumshoos | Normal | 418 | 2 | Normal type |
-| 759 | Stufful | Normal/Fighting | 340 | 1 | Normal type |
-| 760 | Bewear | Normal/Fighting | 500 | 3 | Normal type |
-| 775 | Komala | Normal | 480 | 3 | Normal type |
-| 780 | Drampa | Normal/Dragon | 485 | 3 | Normal type |
-| 819 | Skwovet | Normal | 275 | 1 | Normal type |
-| 820 | Greedent | Normal | 460 | 3 | Normal type |
+| 440 | Happiny | Normal | 220 | 1 | species |
+| 441 | Chatot | Normal/Flying | 411 | 2 | species |
+| 506 | Lillipup | Normal | 275 | 1 | species |
+| 507 | Herdier | Normal | 370 | 2 | species |
+| 508 | Stoutland | Normal | 500 | 3 | species |
+| 519 | Pidove | Normal/Flying | 264 | 1 | species |
+| 520 | Tranquill | Normal/Flying | 358 | 2 | species |
+| 521 | Unfezant | Normal/Flying | 488 | 3 | species |
+| 540 | Sewaddle | Bug/Grass | 310 | 1 | species |
+| 541 | Swadloon | Bug/Grass | 380 | 2 | species |
+| 542 | Leavanny | Bug/Grass | 500 | 3 | species |
+| 546 | Cottonee | Grass/Fairy | 280 | 1 | species |
+| 547 | Whimsicott | Grass/Fairy | 480 | 3 | species |
+| 626 | Bouffalant | Normal | 490 | 3 | species |
+| 627 | Rufflet | Normal/Flying | 350 | 2 | species |
+| 628 | Braviary | Normal/Flying | 510 | 3 | form |
+| 661 | Fletchling | Normal/Flying | 278 | 1 | species |
+| 676 | Furfrou | Normal | 472 | 3 | species |
+| 731 | Pikipek | Normal/Flying | 265 | 1 | species |
+| 732 | Trumbeak | Normal/Flying | 355 | 2 | species |
+| 733 | Toucannon | Normal/Flying | 485 | 3 | species |
+| 742 | Cutiefly | Bug/Fairy | 304 | 1 | species |
+| 743 | Ribombee | Bug/Fairy | 464 | 3 | species |
+| 819 | Skwovet | Normal | 275 | 1 | species |
+| 820 | Greedent | Normal | 460 | 3 | species |
+| 830 | Eldegoss | Grass | 460 | 3 | species |
 | 831 | Wooloo | Normal | 270 | 1 | species |
 | 832 | Dubwool | Normal | 490 | 3 | species |
-| 862 | Obstagoon | Dark/Normal | 520 | 3 | Normal type |
-| 876 | Indeedee | Psychic/Normal | 475 | 3 | Normal type |
-| 899 | Wyrdeer | Normal/Psychic | 525 | 3 | Normal type |
-| 901 | Ursaluna | Ground/Normal | 550 | 4 | Normal type |
-| 915 | Lechonk | Normal | 254 | 1 | Normal type |
-| 916 | Oinkologne | Normal | 489 | 3 | Normal type |
-| 924 | Tandemaus | Normal | 305 | 1 | Normal type |
-| 925 | Maushold | Normal | 470 | 3 | Normal type |
-| 928 | Smoliv | Grass/Normal | 260 | 1 | Normal type |
-| 929 | Dolliv | Grass/Normal | 354 | 2 | Normal type |
-| 930 | Arboliva | Grass/Normal | 510 | 3 | Normal type |
-| 931 | Squawkabilly | Normal/Flying | 417 | 2 | Normal type |
-| 944 | Shroodle | Poison/Normal | 290 | 1 | Normal type |
-| 945 | Grafaiai | Poison/Normal | 485 | 3 | Normal type |
-| 967 | Cyclizar | Dragon/Normal | 501 | 3 | Normal type |
-| 981 | Farigiraf | Normal/Psychic | 520 | 3 | Normal type |
-| 982 | Dudunsparce | Normal | 520 | 3 | Normal type |
+| 838 | Carkol | Rock/Fire | 410 | 2 | species |
+| 839 | Coalossal | Rock/Fire | 510 | 3 | species |
+| 869 | Alcremie | Fairy | 495 | 3 | species |
+| 901 | Ursaluna | Ground/Normal | 550 | 4 | species |
+| 915 | Lechonk | Normal | 254 | 1 | species |
+| 916 | Oinkologne | Normal | 489 | 3 | species |
+| 917 | Tarountula | Bug | 210 | 1 | species |
+| 918 | Spidops | Bug | 404 | 2 | species |
+| 926 | Fidough | Fairy | 312 | 1 | species |
+| 927 | Dachsbun | Fairy | 477 | 3 | species |
+| 928 | Smoliv | Grass/Normal | 260 | 1 | species |
+| 929 | Dolliv | Grass/Normal | 354 | 2 | species |
+| 930 | Arboliva | Grass/Normal | 510 | 3 | species |
+| 931 | Squawkabilly | Normal/Flying | 417 | 2 | species |
+| 999 | Gimmighoul | Ghost | 300 | 1 | species |
+| 1000 | Gholdengo | Steel/Ghost | 550 | 4 | species |
+
+Also given it, once Cobblemon adds them: Diancie, Melmetal.

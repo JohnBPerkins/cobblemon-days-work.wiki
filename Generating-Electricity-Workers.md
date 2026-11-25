@@ -2,13 +2,12 @@
 
 # Who can do Generating Electricity
 
-**From types:** Electric. **Species with an entry of their own:** 0. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+**From types:** Electric. **Species with an entry of their own:** 4. Levels are explained on [Suitabilities](Suitabilities#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|
 | 25 | Pikachu | Electric | 320 | 1 | Electric type |
 | 26 | Raichu | Electric | 485 | 3 | Electric type |
-| 26 | Raichu (Alola) | Electric/Psychic | 485 | 3 | Electric type |
 | 74 | Geodude (Alola) | Rock/Electric | 300 | 1 | Electric type |
 | 75 | Graveler (Alola) | Rock/Electric | 390 | 2 | Electric type |
 | 76 | Golem (Alola) | Rock/Electric | 495 | 3 | Electric type |
@@ -49,6 +48,9 @@
 | 587 | Emolga | Electric/Flying | 428 | 2 | Electric type |
 | 595 | Joltik | Bug/Electric | 319 | 1 | Electric type |
 | 596 | Galvantula | Bug/Electric | 472 | 3 | Electric type |
+| 599 | Klink | Steel | 300 | 1 | species |
+| 600 | Klang | Steel | 440 | 2 | species |
+| 601 | Klinklang | Steel | 520 | 3 | species |
 | 602 | Tynamo | Electric | 275 | 1 | Electric type |
 | 603 | Eelektrik | Electric | 405 | 2 | Electric type |
 | 604 | Eelektross | Electric | 515 | 3 | Electric type |
@@ -72,3 +74,4 @@
 | 939 | Bellibolt | Electric | 495 | 3 | Electric type |
 | 940 | Wattrel | Electric/Flying | 280 | 1 | Electric type |
 | 941 | Kilowattrel | Electric/Flying | 490 | 3 | Electric type |
+| 1018 | Archaludon | Steel/Dragon | 600 | 4 | species |

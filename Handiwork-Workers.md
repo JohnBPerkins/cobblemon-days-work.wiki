@@ -2,13 +2,11 @@
 
 # Who can do Handiwork
 
-**From types:** none. **Species with an entry of their own:** 29. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+**From types:** none. **Species with an entry of their own:** 42. Levels are explained on [Suitabilities](Suitabilities#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|
 | 52 | Meowth | Normal | 290 | 1 | species |
-| 52 | Meowth (Alola) | Dark | 290 | 1 | species |
-| 52 | Meowth (Galar) | Steel | 290 | 1 | species |
 | 53 | Persian | Normal | 440 | 2 | species |
 | 53 | Persian (Alola) | Dark | 440 | 2 | species |
 | 56 | Mankey | Fighting | 305 | 1 | species |
@@ -19,12 +17,14 @@
 | 106 | Hitmonlee | Fighting | 455 | 3 | species |
 | 107 | Hitmonchan | Fighting | 455 | 3 | species |
 | 190 | Aipom | Normal | 360 | 2 | species |
+| 235 | Smeargle | Normal | 250 | 1 | species |
 | 237 | Hitmontop | Fighting | 455 | 3 | species |
 | 287 | Slakoth | Normal | 280 | 1 | species |
 | 288 | Vigoroth | Normal | 440 | 2 | species |
 | 289 | Slaking | Normal | 670 | 5 | species |
 | 296 | Makuhita | Fighting | 237 | 1 | species |
 | 297 | Hariyama | Fighting | 474 | 3 | species |
+| 390 | Chimchar | Fire | 309 | 1 | species |
 | 391 | Monferno | Fire/Fighting | 405 | 2 | species |
 | 392 | Infernape | Fire/Fighting | 534 | 3 | species |
 | 424 | Ambipom | Normal | 482 | 3 | species |
@@ -35,6 +35,16 @@
 | 534 | Conkeldurr | Fighting | 505 | 3 | species |
 | 538 | Throh | Fighting | 465 | 3 | species |
 | 539 | Sawk | Fighting | 465 | 3 | species |
+| 542 | Leavanny | Bug/Grass | 500 | 3 | species |
 | 674 | Pancham | Fighting | 348 | 1 | species |
 | 675 | Pangoro | Fighting/Dark | 495 | 3 | species |
+| 810 | Grookey | Grass | 310 | 1 | species |
+| 811 | Thwackey | Grass | 420 | 2 | species |
+| 812 | Rillaboom | Grass | 530 | 3 | species |
+| 945 | Grafaiai | Poison/Normal | 485 | 3 | species |
+| 957 | Tinkatink | Fairy/Steel | 297 | 1 | species |
+| 958 | Tinkatuff | Fairy/Steel | 380 | 2 | species |
+| 959 | Tinkaton | Fairy/Steel | 506 | 3 | species |
 | 979 | Annihilape | Fighting/Ghost | 535 | 3 | species |
+
+Also given it, once Cobblemon adds them: Ironhands, Oranguru, Passimian.

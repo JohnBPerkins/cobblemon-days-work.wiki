@@ -2,7 +2,7 @@
 
 # Who can do Planting
 
-**From types:** Grass. **Species with an entry of their own:** 0. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+**From types:** Grass. **Species with an entry of their own:** 5. Levels are explained on [Suitabilities](Suitabilities#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|
@@ -21,7 +21,6 @@
 | 101 | Electrode (Hisui) | Electric/Grass | 490 | 3 | Grass type |
 | 102 | Exeggcute | Grass/Psychic | 325 | 1 | Grass type |
 | 103 | Exeggutor | Grass/Psychic | 530 | 3 | Grass type |
-| 103 | Exeggutor (Alola) | Grass/Dragon | 530 | 3 | Grass type |
 | 114 | Tangela | Grass | 435 | 2 | Grass type |
 | 152 | Chikorita | Grass | 318 | 1 | Grass type |
 | 153 | Bayleef | Grass | 405 | 2 | Grass type |
@@ -86,12 +85,16 @@
 | 650 | Chespin | Grass | 313 | 1 | Grass type |
 | 651 | Quilladin | Grass | 405 | 2 | Grass type |
 | 652 | Chesnaught | Grass/Fighting | 530 | 3 | Grass type |
+| 670 | Floette | Fairy | 371 | 2 | species |
+| 670 | Floette (Eternal) | Fairy | 551 | 4 | species |
+| 671 | Florges | Fairy | 552 | 4 | species |
 | 672 | Skiddo | Grass | 350 | 2 | Grass type |
 | 673 | Gogoat | Grass | 531 | 3 | Grass type |
 | 708 | Phantump | Ghost/Grass | 309 | 1 | Grass type |
 | 709 | Trevenant | Ghost/Grass | 474 | 3 | Grass type |
 | 710 | Pumpkaboo | Ghost/Grass | 335 | 1 | Grass type |
 | 711 | Gourgeist | Ghost/Grass | 494 | 3 | Grass type |
+| 716 | Xerneas | Fairy | 680 | 5 | species |
 | 722 | Rowlet | Grass/Flying | 320 | 1 | Grass type |
 | 723 | Dartrix | Grass/Flying | 420 | 2 | Grass type |
 | 724 | Decidueye | Grass/Ghost | 530 | 3 | Grass type |
@@ -130,3 +133,5 @@
 | 1012 | Poltchageist | Grass/Ghost | 308 | 1 | Grass type |
 | 1013 | Sinistcha | Grass/Ghost | 508 | 3 | Grass type |
 | 1019 | Hydrapple | Grass/Dragon | 540 | 3 | Grass type |
+
+Also given it, once Cobblemon adds them: Calyrex, Landorus.

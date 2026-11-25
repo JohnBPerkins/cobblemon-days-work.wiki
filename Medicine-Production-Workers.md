@@ -2,94 +2,65 @@
 
 # Who can do Medicine Production
 
-**From types:** Psychic. **Species with an entry of their own:** 0. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+**From types:** none. **Species with an entry of their own:** 60. Levels are explained on [Suitabilities](Suitabilities#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|
-| 26 | Raichu (Alola) | Electric/Psychic | 485 | 1 | Psychic type |
-| 63 | Abra | Psychic | 310 | 1 | Psychic type |
-| 64 | Kadabra | Psychic | 400 | 2 | Psychic type |
-| 65 | Alakazam | Psychic | 500 | 3 | Psychic type |
-| 77 | Ponyta (Galar) | Psychic | 410 | 2 | Psychic type |
-| 78 | Rapidash (Galar) | Psychic/Fairy | 500 | 3 | Psychic type |
-| 79 | Slowpoke | Water/Psychic | 315 | 1 | Psychic type |
-| 79 | Slowpoke (Galar) | Psychic | 315 | 1 | Psychic type |
-| 80 | Slowbro | Water/Psychic | 490 | 3 | Psychic type |
-| 80 | Slowbro (Galar) | Poison/Psychic | 490 | 3 | Psychic type |
-| 96 | Drowzee | Psychic | 328 | 1 | Psychic type |
-| 97 | Hypno | Psychic | 483 | 3 | Psychic type |
-| 102 | Exeggcute | Grass/Psychic | 325 | 1 | Psychic type |
-| 103 | Exeggutor | Grass/Psychic | 530 | 3 | Psychic type |
-| 121 | Starmie | Water/Psychic | 520 | 2 | Psychic type |
-| 122 | Mr. Mime | Psychic/Fairy | 460 | 3 | Psychic type |
-| 122 | Mr. Mime (Galar) | Ice/Psychic | 460 | 3 | Psychic type |
-| 124 | Jynx | Ice/Psychic | 455 | 3 | Psychic type |
-| 144 | Articuno (Galar) | Psychic/Flying | 580 | 4 | Psychic type |
-| 150 | Mewtwo | Psychic | 680 | 5 | Psychic type |
-| 151 | Mew | Psychic | 600 | 4 | Psychic type |
-| 177 | Natu | Psychic/Flying | 320 | 1 | Psychic type |
-| 178 | Xatu | Psychic/Flying | 470 | 3 | Psychic type |
-| 196 | Espeon | Psychic | 525 | 2 | Psychic type |
-| 199 | Slowking | Water/Psychic | 490 | 3 | Psychic type |
-| 199 | Slowking (Galar) | Poison/Psychic | 490 | 3 | Psychic type |
-| 201 | Unown | Psychic | 336 | 1 | Psychic type |
-| 202 | Wobbuffet | Psychic | 405 | 2 | Psychic type |
-| 203 | Girafarig | Normal/Psychic | 455 | 3 | Psychic type |
-| 238 | Smoochum | Ice/Psychic | 305 | 1 | Psychic type |
-| 249 | Lugia | Psychic/Flying | 680 | 5 | Psychic type |
-| 280 | Ralts | Psychic/Fairy | 198 | 1 | Psychic type |
-| 281 | Kirlia | Psychic/Fairy | 278 | 1 | Psychic type |
-| 282 | Gardevoir | Psychic/Fairy | 518 | 3 | Psychic type |
-| 307 | Meditite | Fighting/Psychic | 280 | 1 | Psychic type |
-| 308 | Medicham | Fighting/Psychic | 410 | 2 | Psychic type |
-| 325 | Spoink | Psychic | 330 | 1 | Psychic type |
-| 326 | Grumpig | Psychic | 470 | 3 | Psychic type |
-| 337 | Lunatone | Rock/Psychic | 460 | 3 | Psychic type |
-| 338 | Solrock | Rock/Psychic | 460 | 3 | Psychic type |
-| 343 | Baltoy | Ground/Psychic | 300 | 1 | Psychic type |
-| 344 | Claydol | Ground/Psychic | 500 | 3 | Psychic type |
-| 358 | Chimecho | Psychic | 455 | 3 | Psychic type |
-| 360 | Wynaut | Psychic | 260 | 1 | Psychic type |
-| 374 | Beldum | Steel/Psychic | 300 | 1 | Psychic type |
-| 375 | Metang | Steel/Psychic | 420 | 2 | Psychic type |
-| 376 | Metagross | Steel/Psychic | 600 | 4 | Psychic type |
-| 380 | Latias | Dragon/Psychic | 600 | 4 | Psychic type |
-| 381 | Latios | Dragon/Psychic | 600 | 4 | Psychic type |
-| 433 | Chingling | Psychic | 285 | 1 | Psychic type |
-| 436 | Bronzor | Steel/Psychic | 300 | 1 | Psychic type |
-| 437 | Bronzong | Steel/Psychic | 500 | 3 | Psychic type |
-| 439 | Mime Jr. | Psychic/Fairy | 310 | 1 | Psychic type |
-| 475 | Gallade | Psychic/Fighting | 518 | 3 | Psychic type |
-| 517 | Munna | Psychic | 292 | 1 | Psychic type |
-| 518 | Musharna | Psychic | 487 | 3 | Psychic type |
-| 527 | Woobat | Psychic/Flying | 323 | 1 | Psychic type |
-| 528 | Swoobat | Psychic/Flying | 425 | 2 | Psychic type |
-| 561 | Sigilyph | Psychic/Flying | 490 | 3 | Psychic type |
-| 574 | Gothita | Psychic | 290 | 1 | Psychic type |
-| 575 | Gothorita | Psychic | 390 | 2 | Psychic type |
-| 576 | Gothitelle | Psychic | 490 | 3 | Psychic type |
-| 577 | Solosis | Psychic | 290 | 1 | Psychic type |
-| 578 | Duosion | Psychic | 370 | 2 | Psychic type |
-| 579 | Reuniclus | Psychic | 490 | 3 | Psychic type |
-| 605 | Elgyem | Psychic | 335 | 1 | Psychic type |
-| 606 | Beheeyem | Psychic | 485 | 3 | Psychic type |
-| 628 | Braviary (Hisui) | Psychic/Flying | 510 | 2 | Psychic type |
-| 655 | Delphox | Fire/Psychic | 534 | 1 | Psychic type |
-| 677 | Espurr | Psychic | 355 | 2 | Psychic type |
-| 678 | Meowstic | Psychic | 466 | 3 | Psychic type |
-| 686 | Inkay | Dark/Psychic | 288 | 1 | Psychic type |
-| 687 | Malamar | Dark/Psychic | 482 | 3 | Psychic type |
-| 779 | Bruxish | Water/Psychic | 475 | 3 | Psychic type |
-| 856 | Hatenna | Psychic | 265 | 1 | Psychic type |
-| 857 | Hattrem | Psychic | 370 | 2 | Psychic type |
-| 858 | Hatterene | Psychic/Fairy | 510 | 3 | Psychic type |
-| 866 | Mr. Rime | Ice/Psychic | 520 | 3 | Psychic type |
-| 876 | Indeedee | Psychic/Normal | 475 | 3 | Psychic type |
-| 899 | Wyrdeer | Normal/Psychic | 525 | 2 | Psychic type |
-| 936 | Armarouge | Fire/Psychic | 525 | 2 | Psychic type |
-| 954 | Rabsca | Bug/Psychic | 470 | 2 | Psychic type |
-| 955 | Flittle | Psychic | 255 | 1 | Psychic type |
-| 956 | Espathra | Psychic | 481 | 3 | Psychic type |
-| 976 | Veluza | Water/Psychic | 478 | 3 | Psychic type |
-| 981 | Farigiraf | Normal/Psychic | 520 | 3 | Psychic type |
-| 1010 | Iron Leaves | Grass/Psychic | 590 | 4 | Psychic type |
+| 43 | Oddish | Grass/Poison | 320 | 1 | species |
+| 44 | Gloom | Grass/Poison | 395 | 2 | species |
+| 45 | Vileplume | Grass/Poison | 490 | 3 | species |
+| 46 | Paras | Bug/Grass | 285 | 1 | species |
+| 47 | Parasect | Bug/Grass | 405 | 2 | species |
+| 83 | Farfetch’d | Normal/Flying | 377 | 2 | species |
+| 83 | Farfetch’d (Galar) | Fighting | 377 | 2 | species |
+| 113 | Chansey | Normal | 450 | 3 | species |
+| 182 | Bellossom | Grass | 490 | 3 | species |
+| 199 | Slowking | Water/Psychic | 490 | 3 | species |
+| 199 | Slowking (Galar) | Poison/Psychic | 490 | 3 | species |
+| 200 | Misdreavus | Ghost | 435 | 2 | species |
+| 213 | Shuckle | Bug/Rock | 505 | 3 | species |
+| 216 | Teddiursa | Normal | 330 | 1 | species |
+| 241 | Miltank | Normal | 490 | 3 | species |
+| 242 | Blissey | Normal | 540 | 3 | species |
+| 285 | Shroomish | Grass | 295 | 1 | species |
+| 286 | Breloom | Grass/Fighting | 460 | 3 | species |
+| 307 | Meditite | Fighting/Psychic | 280 | 1 | species |
+| 308 | Medicham | Fighting/Psychic | 410 | 2 | species |
+| 315 | Roselia | Grass/Poison | 400 | 2 | species |
+| 406 | Budew | Grass/Poison | 280 | 1 | species |
+| 407 | Roserade | Grass/Poison | 515 | 3 | species |
+| 415 | Combee | Bug/Flying | 244 | 1 | species |
+| 416 | Vespiquen | Bug/Flying | 474 | 3 | species |
+| 429 | Mismagius | Ghost | 495 | 3 | species |
+| 440 | Happiny | Normal | 220 | 1 | species |
+| 453 | Croagunk | Poison/Fighting | 300 | 1 | species |
+| 454 | Toxicroak | Poison/Fighting | 490 | 3 | species |
+| 511 | Pansage | Grass | 316 | 1 | species |
+| 512 | Simisage | Grass | 498 | 3 | species |
+| 548 | Petilil | Grass | 280 | 1 | species |
+| 549 | Lilligant | Grass | 480 | 3 | species |
+| 549 | Lilligant (Hisui) | Grass/Fighting | 480 | 3 | species |
+| 590 | Foongus | Grass/Poison | 294 | 1 | species |
+| 591 | Amoonguss | Grass/Poison | 464 | 3 | species |
+| 594 | Alomomola | Water | 470 | 3 | species |
+| 654 | Braixen | Fire | 409 | 2 | species |
+| 655 | Delphox | Fire/Psychic | 534 | 3 | species |
+| 682 | Spritzee | Fairy | 341 | 1 | species |
+| 683 | Aromatisse | Fairy | 462 | 3 | species |
+| 742 | Cutiefly | Bug/Fairy | 304 | 1 | species |
+| 743 | Ribombee | Bug/Fairy | 464 | 3 | species |
+| 755 | Morelull | Grass/Fairy | 285 | 1 | species |
+| 756 | Shiinotic | Grass/Fairy | 405 | 2 | species |
+| 764 | Comfey | Fairy | 485 | 3 | species |
+| 854 | Sinistea | Ghost | 308 | 1 | species |
+| 855 | Polteageist | Ghost | 508 | 3 | species |
+| 856 | Hatenna | Psychic | 265 | 1 | species |
+| 857 | Hattrem | Psychic | 370 | 2 | species |
+| 858 | Hatterene | Psychic/Fairy | 510 | 3 | species |
+| 934 | Garganacl | Rock | 500 | 3 | species |
+| 948 | Toedscool | Ground/Grass | 335 | 1 | species |
+| 949 | Toedscruel | Ground/Grass | 515 | 3 | species |
+| 1012 | Poltchageist | Grass/Ghost | 308 | 1 | species |
+| 1013 | Sinistcha | Grass/Ghost | 508 | 3 | species |
+
+Also given it, once Cobblemon adds them: Brutebonnet, Calyrex, Celebi, Cresselia, Oranguru, Pecharunt, Tapulele.
