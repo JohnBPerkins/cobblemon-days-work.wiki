@@ -2,7 +2,9 @@
 
 # Who can do Watering
 
-**From types:** Water. **Species with an entry of their own:** 0. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+Waters growing crops, sometimes fertilizing them.
+
+**From types:** Water. Levels are explained on [Work Skills](Work-Skills#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|

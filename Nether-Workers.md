@@ -2,7 +2,9 @@
 
 # Who can do Nether Work
 
-**From types:** Ghost. **Species with an entry of their own:** 11. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+Farms nether wart, cuts nether vines; chops nether trees with Lumbering.
+
+**From types:** Ghost. Some species and forms have it whatever their types (Why: species or form). Levels are explained on [Work Skills](Work-Skills#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|

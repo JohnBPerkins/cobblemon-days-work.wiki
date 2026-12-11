@@ -2,7 +2,9 @@
 
 # Who can do Gathering
 
-**From types:** Grass. **Species with an entry of their own:** 11. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+Harvests ripe crops and berries.
+
+**From types:** Grass. Some species and forms have it whatever their types (Why: species or form). Levels are explained on [Work Skills](Work-Skills#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|

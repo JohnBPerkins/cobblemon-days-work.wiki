@@ -2,7 +2,9 @@
 
 # Who can do Mining
 
-**From types:** Fighting, Ground. **Species with an entry of their own:** 20. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+Mines boulders, amethyst, tumblestone and type gems.
+
+**From types:** Fighting, Ground. Some species and forms have it whatever their types (Why: species or form). Levels are explained on [Work Skills](Work-Skills#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|

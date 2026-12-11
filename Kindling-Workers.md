@@ -2,7 +2,9 @@
 
 # Who can do Kindling
 
-**From types:** Fire. **Species with an entry of their own:** 0. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+Lights furnaces, blast furnaces, smokers and brewing stands.
+
+**From types:** Fire. Levels are explained on [Work Skills](Work-Skills#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|

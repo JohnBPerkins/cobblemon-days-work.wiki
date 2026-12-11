@@ -2,7 +2,9 @@
 
 # Who can do Transporting
 
-**From types:** Flying. **Species with an entry of their own:** 23. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+Picks up drops, delivers them, restocks troughs.
+
+**From types:** Flying. Some species and forms have it whatever their types (Why: species or form). Levels are explained on [Work Skills](Work-Skills#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|

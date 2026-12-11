@@ -2,7 +2,9 @@
 
 # Who can do Planting
 
-**From types:** Grass. **Species with an entry of their own:** 5. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+Plants farmland with seeds brought to it.
+
+**From types:** Grass. Some species and forms have it whatever their types (Why: species or form). Levels are explained on [Work Skills](Work-Skills#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|

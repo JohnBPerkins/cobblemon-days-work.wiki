@@ -2,7 +2,9 @@
 
 # Who can do Lumbering
 
-**From types:** Fighting. **Species with an entry of their own:** 50. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+Chops trees and replants saplings.
+
+**From types:** Fighting. Some species and forms have it whatever their types (Why: species or form). Levels are explained on [Work Skills](Work-Skills#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|

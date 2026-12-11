@@ -2,7 +2,9 @@
 
 # Who can do Unearthing
 
-**From types:** Rock. **Species with an entry of their own:** 1. Levels are explained on [Suitabilities](Suitabilities#work-levels).
+Raises boulders out of open ground for miners.
+
+**From types:** Rock. Some species and forms have it whatever their types (Why: species or form). Levels are explained on [Work Skills](Work-Skills#work-levels).
 
 | # | Pokémon | Types | Base stats | Level | Why |
 |---|---|---|---|---|---|
