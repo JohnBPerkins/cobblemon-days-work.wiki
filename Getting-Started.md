@@ -3,7 +3,7 @@
 ## Requirements
 
 - Minecraft **1.21.1**
-- [Cobblemon](https://cobblemon.com) **1.8** (any 1.8 version)
+- [Cobblemon](https://cobblemon.com) **1.8** (any 1.8 version, from 1.8.0; not 1.7 or 1.9)
 - **Fabric Loader + Fabric API**, or **NeoForge**
 - [Architectury API](https://modrinth.com/mod/architectury-api) **13.0.8** or later (the shared
   library Day's Work uses to run on both loaders)

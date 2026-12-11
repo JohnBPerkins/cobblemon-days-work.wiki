@@ -27,31 +27,9 @@ the bottom of the list: pick "Owned" there to see only the ones you have.
 | [Transporting](Transporting) | Picks up drops, delivers them, restocks troughs | Flying |
 | [Nether Work](Nether-Work) | Farms nether wart, cuts nether vines; chops nether trees with Lumbering | Ghost |
 
-## From types
-
-| Type | Work skills |
-|---|---|
-| Normal | none |
-| Fire | [Kindling](Kindling) |
-| Water | [Watering](Watering) |
-| Grass | [Planting](Planting), [Gathering](Gathering) |
-| Electric | none |
-| Ice | none |
-| Fighting | [Lumbering](Lumbering), [Mining](Mining-and-Unearthing) |
-| Poison | none |
-| Ground | [Mining](Mining-and-Unearthing) |
-| Flying | [Transporting](Transporting) |
-| Psychic | none |
-| Bug | none |
-| Rock | [Unearthing](Mining-and-Unearthing) |
-| Ghost | [Nether Work](Nether-Work) |
-| Dragon | none |
-| Dark | none |
-| Steel | none |
-| Fairy | none |
-
 Dual-type Pokémon get the work skills of both types: Gyarados (Water/Flying) waters crops and
-transports.
+transports. Some species have a skill whatever their types, or are left without one their type
+gives: each skill's page lists them.
 
 ## Work levels
 
