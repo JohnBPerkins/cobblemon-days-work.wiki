@@ -22,7 +22,7 @@ the bottom of the list: pick "Owned" there to see only the ones you have.
 | [Planting](Planting) | Plants farmland with seeds brought to it | Grass |
 | [Gathering](Gathering) | Harvests ripe crops and berries | Grass |
 | [Lumbering](Lumbering) | Chops trees and replants saplings | Fighting |
-| [Mining](Mining-and-Unearthing) | Mines boulders, amethyst, tumblestone and type gems | Fighting, Ground |
+| [Mining](Mining-and-Unearthing) | Mines boulders, ore in view, amethyst, tumblestone and type gems | Fighting, Ground |
 | [Unearthing](Mining-and-Unearthing) | Raises boulders out of open ground for miners | Rock |
 | [Transporting](Transporting) | Picks up drops, delivers them, restocks troughs | Flying |
 | [Nether Work](Nether-Work) | Farms nether wart, cuts nether vines; chops nether trees with Lumbering | Ghost |
